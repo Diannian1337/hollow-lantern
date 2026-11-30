@@ -1,0 +1,26 @@
+Continue the desktop app work. Read desktop/README.md and the recent changes first.
+
+5. The game engine now supports three AI providers (lab/ and game-ui/ were updated today; they stay read-only for you). Add them to the desktop app. First add this to the spec: a new requirement in .kiro/specs/desktop-app/requirements.md, a short design note in design.md, and task 16 in tasks.md. Then implement it test-first and tick task 16 only when its check passes.
+   Contract (read lab/src/llm.js and game-ui/server.js to confirm, do not edit them):
+   - Env names the server reads: ANTHROPIC_API_KEY, DEEPSEEK_API_KEY, OPENAI_API_KEY; optional ANTHROPIC_MODEL, DEEPSEEK_MODEL, OPENAI_MODEL.
+   - GET /api/status keeps { model, hasKey } (Anthropic) and adds providers: { anthropic|deepseek|openai: { name, model, hasKey, keyEnv } }.
+   - POST /api/games accepts provider 'anthropic' | 'deepseek' | 'openai' | 'mock'; a provider whose key is not set becomes 'mock'.
+   - The player picks the provider per game inside the game (Options → AI lists DeepSeek and GPT only when their key is set). So the desktop Settings window does NOT add its own provider picker. It adds one API key field per provider (Anthropic, DeepSeek, OpenAI): each stored separately with safeStorage, masked, with a clear button, plus an optional model field per provider (blank = the engine default; show the default from /api/status as the placeholder; keep the existing Haiku/Sonnet/Opus choice for Anthropic). Saved keys reach the server only as the env names above, and the server restarts when a key changes (as it does now).
+   - Migrate an existing settings.json so a saved Anthropic key and model are kept.
+   - First-run: any one key is enough; Play offline still works with none.
+   - Logs, error pages and the README never show any key; extend the redaction test to all three env names.
+   - Use only fake keys in tests. Do not call the real DeepSeek or OpenAI APIs.
+   - Extend the contract test: with fake DEEPSEEK_API_KEY and OPENAI_API_KEY in the env, /api/status reports hasKey true for those providers; without them, false.
+   - The staging allow-list must include every lab/ and game-ui/ file and dependency the new engine needs at runtime (several files changed or were added today; check lab/package.json for new dependencies). Prove it by running a Mock game from the staged folder before building.
+   - Strings in en and zh (each language whole, no mixing).
+
+6. Full release test of the portable exe, as a judge would use it, and fix whatever fails:
+   0. Make the portable's cold start as short as you can, since every launch now unpacks (36 s on this PC, 70 s before). Try, one at a time and measuring each: keep only the en-US and zh-CN Electron locales (electronLanguages); a faster compression setting for the portable target (for example "normal" or "store") if it shortens the unpack; and anything else in the package that is not needed at runtime. Keep the settings that give the best start time at a reasonable file size, and add a row per try (exe size, time to "game server ready") to the Release test table. Do not change lab/ or game-ui/.
+   a. Cold first launch: no copy running, delete this build's unpack folder in %TEMP% if one exists, and use a throwaway user-data folder (HL_USER_DATA) so it behaves like a new PC. One click. Measure time to the splash and to "game server ready" in desktop.log. The first-run Settings window must appear (no key); choose Play offline.
+   b. Play: drive the packaged app (Playwright _electron.launch with executablePath pointing at the unpacked app, or the portable's own unpack folder) through a Mock Watch game and a Mock New Game until dialogue lines appear and at least one turn passes; switch the language to 简体中文 and back. No errors in desktop.log.
+   c. Relaunch: quit, launch the portable again (warm start), measure the time, confirm the title screen and that the window position and settings were kept.
+   d. Double launch: launch twice about 10 s apart, and once more with two launches 1 s apart. The app must reach the title with no server crash, and only one window may exist.
+   e. Quit cleanly: after quitting, no Hollow Lantern, electron or game server processes remain.
+   f. The same cold-start check for the zip build and the installer (install to a temp folder, start, uninstall).
+   Put the results (times, pass/fail) in a table in desktop/README.md under "Release test", and in your final summary.
+Rules: work only in desktop/ (and .kiro/ if a spec note is needed). lab/ and game-ui/ are read-only: other agents are editing them. Never open, print or copy lab/.env, and use no real Anthropic key (Mock games only). In PowerShell use npm.cmd. Run npm.cmd test and npm.cmd run test:contract after any code change, and rebuild with npm.cmd run dist if anything in the app or the build config changed. Quit every copy of the app you start, and delete any throwaway user-data or install folders you created. Files in English. You are headless: nobody can answer questions; make reasonable choices and keep going. When done, stop and end with a summary in Chinese: the Release test table, what you fixed, the dist file names with full paths and sizes, and anything you could not verify.

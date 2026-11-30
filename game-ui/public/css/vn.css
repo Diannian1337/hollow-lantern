@@ -1,0 +1,220 @@
+/* In-game screens (meeting, confrontation, vote, free time, private talk, night), laid out like a
+   trial visual novel: no dialogue box. The text sits on a dark shade at the bottom of the scene,
+   between ink flourishes; the corners hold the controls (js/hud.js); the speaker stands in the
+   center. Stage pixels throughout (1600x900). Colors come from the tokens in game.css. */
+
+/* ───────────── Frame: shade, ink, corners, caption ───────────── */
+.vn-shade { position: absolute; inset: 0; pointer-events: none; background:
+  radial-gradient(ellipse 420px 260px at 0 0, rgba(0,0,0,.62), transparent 70%),
+  radial-gradient(ellipse 380px 260px at 100% 0, rgba(0,0,0,.55), transparent 70%),
+  linear-gradient(180deg, transparent 50%, rgba(6,3,6,.5) 62%, rgba(6,3,6,.84) 76%, rgba(3,2,3,.95) 100%); }
+#hud > .vn-shade, #hud > .vn-ink { pointer-events: none; }
+.vn-ink { position: absolute; left: 0; right: 0; bottom: 0; height: 340px; }
+
+.vn-corner { position: absolute; padding: 0; border: 0; background: none; cursor: pointer; filter: drop-shadow(0 2px 6px #000); transition: filter .2s, transform .2s; }
+.vn-corner .vn-ico { width: 100%; height: 100%; }
+.vn-corner:hover { filter: drop-shadow(0 0 10px rgba(255,150,70,.7)) brightness(1.15); }
+.vn-corner.tl { left: 16px; top: 8px; width: 140px; height: 122px; }
+.vn-corner.tl:hover { transform: rotate(-4deg); }
+.vn-corner.tr { right: 0; top: 0; width: 240px; height: 210px; }
+.vn-corner.tr .gears g { transform-box: fill-box; transform-origin: center; }
+.vn-corner.tr:hover .g1 { animation: spin 5s linear infinite; }
+.vn-corner.tr:hover .g2 { animation: spin 3s linear infinite reverse; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.vn-where { position: absolute; left: 160px; top: 30px; pointer-events: none; text-shadow: 0 2px 4px #000, 0 0 14px rgba(0,0,0,.9); }
+.vn-where .b { font-family: var(--display); font-weight: 900; font-size: 34px; letter-spacing: .1em; text-transform: uppercase; color: #f1e6d2; line-height: 1; }
+.vn-where .s { margin-top: 6px; font-family: var(--display); font-weight: 700; font-size: 16px; letter-spacing: .26em; text-transform: uppercase; color: var(--orange-hot); }
+.vn-where .n { margin-top: 2px; font-size: 19px; font-style: italic; color: rgba(233,220,196,.72); }
+
+.vn-pills { position: absolute; left: 30px; bottom: 24px; display: flex; gap: 10px; }
+.vn-pill { display: flex; align-items: center; gap: 10px; height: 40px; padding: 0 20px 0 8px; border-radius: 20px; cursor: pointer;
+  background: rgba(22,16,18,.82); border: 1.5px solid rgba(233,220,196,.5); color: #e9dcc4; font-family: var(--serif); font-weight: 600; font-size: 22px;
+  box-shadow: 0 2px 10px rgba(0,0,0,.7); transition: border-color .15s, color .15s; }
+.vn-pill i { width: 22px; height: 22px; border-radius: 50%; border: 1.5px solid rgba(233,220,196,.6); background: radial-gradient(circle at 40% 35%, #8a7e74, #3a3234); }
+.vn-pill:hover { border-color: var(--orange); color: var(--ember); }
+.vn-pill.on i { background: radial-gradient(circle at 40% 35%, #ffe0a0, #e8742a 60%, #7a2c06); box-shadow: 0 0 10px rgba(255,140,60,.9); }
+/* A pill that only holds a place (hud.lookupControls) */
+.vn-pill.stand-in { visibility: hidden; }
+
+/* ───────────── Dialogue (no box) ───────────── */
+.dlg { position: absolute; left: 0; right: 0; bottom: 0; height: 330px; }
+/* Clicks pass through to the stage (main.js advances on any click), so the Auto/Log pills under
+   the text stay clickable; only the interactive bits catch the pointer */
+#dialogue > .dlg { pointer-events: none; }
+.dlg textarea, .dlg .chip, .dlg-actions, .dlg .quote { pointer-events: auto; }
+.dlg.hidden, #stage[data-scene="title"] .dlg, #stage[data-scene="end"] .dlg, #stage[data-scene="boot"] .dlg { display: none; }
+
+/* Nameplate: diamond behind the initial, the rest of the name, the title, a thin rule */
+.plate { position: absolute; left: 214px; top: 22px; height: 104px; display: flex; align-items: baseline; white-space: nowrap; pointer-events: none; animation: plateIn .3s ease-out; }
+.plate:empty, .dlg.narration .plate { display: none; }
+/* In a confrontation the nameplate stands on the speaker's side (the accused is on the right) */
+.dlg.side-r .plate { left: 900px; }
+@keyframes plateIn { from { opacity: 0; transform: translateX(-14px); } }
+.plate .dia { position: absolute; left: 0; top: 8px; width: 84px; height: 84px; transform: rotate(45deg);
+  background: linear-gradient(135deg, rgba(36,24,28,.94), rgba(12,8,10,.94));
+  border: 1.5px solid color-mix(in srgb, var(--acc, #e9dcc4) 70%, transparent);
+  box-shadow: 0 0 0 6px rgba(10,6,8,.5), 0 0 26px rgba(0,0,0,.85); }
+.plate .dia::after { content: ''; position: absolute; inset: 7px; border: 1px solid rgba(233,220,196,.22); }
+.plate .nm { position: relative; font-family: var(--serif); font-weight: 700; line-height: 1; text-shadow: 0 2px 4px #000, 0 0 18px rgba(0,0,0,.9); }
+.plate .first { display: inline-block; width: 84px; text-align: center; font-size: 96px; }
+.plate .rest { margin-left: 4px; font-size: 60px; color: #f3ece2; letter-spacing: .01em; }
+.plate .ttl { position: relative; margin-left: 18px; font-size: 23px; font-style: italic; color: rgba(233,220,196,.78); text-shadow: 0 2px 4px #000; }
+.plate .rule { position: absolute; left: -26px; right: -70px; top: 104px; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(233,220,196,.8) 8%, rgba(233,220,196,.8) 72%, transparent); }
+.plate .rule::before, .plate .rule::after { content: ''; position: absolute; top: -4px; width: 8px; height: 8px; transform: rotate(45deg); background: #e9dcc4; }
+.plate .rule::before { left: 36px; } .plate .rule::after { left: 60%; width: 6px; height: 6px; top: -3px; background: var(--orange); }
+
+.dlg .body { position: absolute; left: 352px; right: 300px; top: 146px; bottom: 20px; }
+.dlg .text { font-size: 31px; font-weight: 600; line-height: 1.36; color: #f3ece2; text-shadow: 0 2px 3px #000, 0 0 14px rgba(0,0,0,.95); }
+.dlg .text.s1 { font-size: 28px; } .dlg .text.s2 { font-size: 25px; } .dlg .text.s3 { font-size: 22px; line-height: 1.3; }
+.dlg.narration .body { left: 300px; right: 300px; top: 120px; }
+.dlg.narration .text { font-style: italic; font-weight: 500; color: rgba(233,220,196,.88); text-align: center; }
+.dlg .inner { margin-top: 6px; font-size: 21px; font-style: italic; color: #b9a8ff; text-shadow: 0 2px 3px #000; }
+.dlg .inner:empty { display: none; }
+.dlg .meta { position: absolute; right: 300px; top: 92px; display: flex; gap: 8px; }
+/* The nameplate is on the right (the accused in a confrontation): its tags go to the left, clear of it */
+.dlg.side-r .meta { right: auto; left: 352px; }
+.dlg .meta .tag { background: rgba(14,9,11,.85); color: var(--ember); }
+
+/* The "next line" diamond, bottom right */
+.dlg .next { position: absolute; right: 254px; bottom: 40px; width: 48px; height: 48px; opacity: 0; transition: opacity .2s; filter: drop-shadow(0 0 6px rgba(0,0,0,.9)); }
+.dlg.ready .next { opacity: 1; animation: nextBob 1.4s ease-in-out infinite; }
+@keyframes nextBob { 50% { transform: translateY(5px); filter: drop-shadow(0 0 8px rgba(255,140,60,.8)); } }
+
+/* Tones */
+.dlg.private .plate .ttl::after { content: var(--t-in-private, '  ·  in private'); color: var(--orange-hot); }
+.dlg.wolf .plate .dia { background: linear-gradient(135deg, #4a0e0e, #1a0404); border-color: var(--wolf); }
+.dlg.wolf .plate .ttl::after { content: var(--t-to-pack, '  ·  to the pack'); color: var(--wolf); }
+.dlg.secret .text { color: #cbbcff; font-style: italic; }
+
+.dlg .thinking { position: absolute; left: 50%; top: 190px; transform: translateX(-50%); display: flex; gap: 14px; }
+.dlg .thinking i { width: 12px; height: 12px; transform: rotate(45deg); background: var(--orange); animation: dots 1.2s infinite; }
+.dlg .thinking i:nth-child(2) { animation-delay: .2s; } .dlg .thinking i:nth-child(3) { animation-delay: .4s; }
+@keyframes dots { 0%, 100% { opacity: .2; } 50% { opacity: 1; } }
+/* Under a line the player just sent: small dots where the "next" mark will be (dialogue.echo) */
+.dlg .thinking.at-next { left: auto; top: auto; right: 252px; bottom: 58px; transform: none; gap: 9px; }
+.dlg .thinking.at-next i { width: 9px; height: 9px; }
+.dlg .wait-note { position: absolute; left: 300px; right: 300px; top: 120px; text-align: center; font-size: 31px; font-style: italic; font-weight: 500;
+  color: rgba(233,220,196,.88); text-shadow: 0 2px 3px #000, 0 0 14px rgba(0,0,0,.95); animation: fadeIn .6s; }
+
+/* ───────────── The player's turn: writing field + torn-paper tabs on the right ───────────── */
+.dlg.input textarea { position: absolute; left: 352px; right: 330px; top: 140px; bottom: 68px; padding: 8px 14px; resize: none; outline: none; user-select: text;
+  background: linear-gradient(180deg, rgba(14,9,11,.55), rgba(14,9,11,.75)); border: 0; border-bottom: 1px solid rgba(233,220,196,.45);
+  font-size: 28px; font-weight: 600; line-height: 1.3; color: #f3ece2; }
+.dlg.input textarea:focus { border-bottom-color: var(--orange); box-shadow: 0 6px 18px -10px rgba(255,140,60,.6); }
+.dlg.input textarea::placeholder { color: rgba(233,220,196,.38); font-style: italic; }
+.dlg.input.has-suggest textarea { top: 180px; font-size: 25px; }
+.dlg .hint { position: absolute; left: 352px; right: 330px; bottom: 6px; font-size: 18px; font-style: italic; color: rgba(233,220,196,.55); }
+
+.dlg-actions, .actbar { position: absolute; right: 0; bottom: 30px; width: 300px; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+.dlg-actions .btn, .actbar .btn { width: 280px; min-width: 0; height: 52px; justify-content: flex-start; padding: 0 0 0 38px; border: 0;
+  font-family: var(--serif); font-weight: 700; font-size: 25px; letter-spacing: .01em; text-transform: none; color: #ece2d0;
+  background: linear-gradient(90deg, rgba(70,56,58,.96), rgba(38,28,30,.96));
+  clip-path: polygon(16px 0, 100% 0, 100% 100%, 8px 100%, 0 80%, 11px 64%, 3px 46%, 13px 30%, 5px 14%);
+  text-shadow: 0 1px 2px #000; transition: transform .15s, filter .15s; }
+.dlg-actions .btn:hover, .actbar .btn:hover { transform: translateX(-10px); filter: brightness(1.2); }
+.dlg-actions .btn.primary, .actbar .btn.primary { background: linear-gradient(90deg, #c4561e, #7a2a0c); color: #fff3e2; }
+.dlg-actions .btn.danger, .actbar .btn.danger { background: linear-gradient(90deg, #8e2420, #4a0c0a); }
+.dlg-actions .btn.ghost, .actbar .btn.ghost { background: linear-gradient(90deg, rgba(40,30,32,.9), rgba(20,14,16,.9)); color: rgba(236,226,208,.8); }
+.dlg-actions .btn.pulse, .actbar .btn.pulse { animation: tabPulse 1.6s ease-in-out infinite; }
+@keyframes tabPulse { 50% { filter: brightness(1.45); } }
+.dlg:has(.dlg-actions):not(.input) .body { right: 330px; }
+
+/* The line being answered, above the nameplate */
+.dlg .quote { position: absolute; left: 214px; bottom: calc(100% + 6px); max-width: 1000px; padding: 8px 18px 10px; font-size: 23px; font-style: italic; line-height: 1.25;
+  background: linear-gradient(90deg, rgba(10,6,8,.86), rgba(10,6,8,.6)); border-left: 3px solid var(--orange); text-shadow: 0 1px 2px #000; }
+.dlg .quote b { display: block; font-style: normal; font-family: var(--display); font-size: 14px; letter-spacing: .14em; color: var(--orange-hot); text-transform: uppercase; }
+
+.chips { position: absolute; display: flex; gap: 10px; flex-wrap: wrap; }
+.chip { display: inline-flex; align-items: center; gap: 8px; padding: 3px 14px; font-size: 19px; cursor: pointer;
+  background: rgba(30,18,10,.9); border: 1px solid var(--orange); color: var(--ember); }
+.chip b { font-family: var(--display); font-size: 13px; letter-spacing: .1em; }
+.chip .x { opacity: .7; margin-left: 4px; }
+.dlg .chips.attach { right: 330px; top: 92px; justify-content: flex-end; }
+.dlg .chips.suggest-in { left: 352px; right: 330px; top: 140px; }
+.dlg .chips.suggest-in { flex-wrap: nowrap; gap: 8px; overflow: hidden; }
+.dlg .chips.suggest-in .chip { font-size: 16px; padding: 2px 10px; white-space: nowrap; background: rgba(16,11,12,.85); color: rgba(233,220,196,.85); border-color: rgba(233,220,196,.35); }
+.dlg .chips.suggest-in .chip:hover { color: var(--ember); border-color: var(--orange); }
+
+/* ───────────── Meeting / night: one figure in the center ───────────── */
+.speaker { position: absolute; left: 50%; top: 84px; width: 600px; height: 900px; margin-left: -300px; transition: filter .3s;
+  filter: drop-shadow(0 0 1.5px rgba(0,0,0,.8)) drop-shadow(0 20px 40px rgba(0,0,0,.5)); }
+.speaker .char-img, .night-figure .char-img, .chat-a .char-img, .chat-b .char-img, .cf-portrait .char-img { object-position: top center; }
+.speaker.silent { filter: brightness(.45) saturate(.6); }
+.enter { animation: figIn .4s ease-out; }
+@keyframes figIn { from { opacity: 0; transform: translateY(16px); } }
+.night-figure { position: absolute; left: 50%; top: 90px; width: 580px; height: 870px; margin-left: -290px; filter: brightness(.72) saturate(.75) drop-shadow(0 0 30px rgba(120,100,255,.25)); }
+
+/* ───────────── Private talk: two figures ───────────── */
+.chat-a, .chat-b { position: absolute; top: 140px; width: 540px; height: 810px; transition: filter .3s; }
+.chat-a { left: 150px; } .chat-b { right: 150px; }
+.chat-b .char-img { transform: scaleX(-1); }
+.chat-b.solo { right: auto; left: 50%; top: 84px; width: 600px; height: 900px; margin-left: -300px; }
+.chat-b.solo .char-img { transform: none; }
+.chat-a.idle, .chat-b.idle { filter: brightness(.45) saturate(.7); }
+
+/* ───────────── Confrontation ───────────── */
+.cf-stage { position: absolute; inset: 0; }
+.cf-portrait { position: absolute; top: 160px; width: 500px; height: 750px; transition: filter .3s, transform .3s; }
+.cf-portrait.left { left: 160px; } .cf-portrait.right { right: 160px; }
+.cf-portrait.right .char-img { transform: scaleX(-1); }
+.cf-portrait.idle { filter: brightness(.45) saturate(.7); }
+.cf-portrait.active { transform: scale(1.02); filter: drop-shadow(0 0 24px rgba(255,120,40,.35)); }
+.cf-portrait .role-tag { display: none; position: absolute; top: 400px; left: 50%; transform: translateX(-50%) rotate(-3deg); padding: 4px 30px 6px; white-space: nowrap;
+  background: linear-gradient(90deg, rgba(70,20,10,.95), rgba(30,8,4,.95)); color: #ffd2a8; font-family: var(--serif); font-weight: 700; font-style: italic; font-size: 28px;
+  clip-path: polygon(10px 0, 100% 4%, calc(100% - 8px) 50%, 100% 96%, 6px 100%, 0 50%); text-shadow: 0 1px 2px #000; }
+.cf-portrait.right .role-tag { transform: translateX(-50%) rotate(3deg); }
+.bolt { position: absolute; left: 740px; top: 150px; width: 120px; height: 430px; }
+.bolt path { fill: none; stroke: var(--orange-hot); stroke-width: 6; filter: drop-shadow(0 0 10px #ff6a1a) drop-shadow(0 0 22px #ff4a0a); }
+.cf-portrait.witness { left: 50%; top: 176px; width: 460px; height: 690px; margin-left: -230px; z-index: 2; animation: witnessIn .4s ease-out; filter: drop-shadow(0 0 30px rgba(160,220,255,.35)); }
+.cf-portrait.witness .role-tag { background: linear-gradient(90deg, rgba(14,40,60,.95), rgba(6,16,26,.95)); color: var(--frost); }
+.cf-stage:has(.witness) .cf-portrait.left, .cf-stage:has(.witness) .cf-portrait.right { filter: brightness(.35) saturate(.6); }
+@keyframes witnessIn { from { opacity: 0; transform: translateY(60px) scale(.95); } }
+.cf-title { position: absolute; left: 0; right: 0; top: 14px; text-align: center; pointer-events: none; }
+.cf-title h1 { margin: 0; font-family: var(--display); font-weight: 900; font-size: 58px; letter-spacing: .06em; line-height: 1; color: #f6ecdc;
+  text-shadow: 0 0 2px #000, 0 4px 0 #3a1a0c, 0 0 30px rgba(255,120,40,.55); }
+.cf-title .vs { margin-top: 6px; font-family: var(--display); font-weight: 700; font-size: 21px; letter-spacing: .08em; text-transform: uppercase; text-shadow: 0 2px 4px #000; }
+.cf-title .vs .dash { color: var(--orange); margin: 0 12px; }
+.cf-title .vs .side { font-family: var(--serif); font-style: italic; font-weight: 700; text-transform: none; letter-spacing: .02em; font-size: 22px; color: #ffcf9e; margin: 0 8px; }
+.cf-title .vs .side.acc { color: #ffb0a0; }
+.cf-title .vs .side.wit { color: var(--frost); }
+.cf-title .vs .x { color: var(--orange); margin: 0 10px; font-size: 18px; }
+/* Public claims: a torn note pinned under the options gear */
+.claims-note { position: absolute; right: 18px; top: 226px; width: 232px; min-height: 120px; padding: 18px 16px 18px; color: #2a1a10; transform: rotate(2deg); pointer-events: none;
+  background: linear-gradient(160deg, #e8d8b4, #c2ac80); box-shadow: 0 10px 30px rgba(0,0,0,.7), inset 0 0 30px rgba(120,80,30,.35);
+  clip-path: polygon(0 3%, 12% 0, 30% 2%, 52% 0, 74% 3%, 100% 0, 98% 30%, 100% 62%, 97% 100%, 70% 97%, 44% 100%, 20% 97%, 2% 100%, 0 70%, 3% 36%); }
+.claims-note h4 { margin: 0 0 8px; text-align: center; font-family: var(--display); font-weight: 900; font-size: 17px; letter-spacing: .08em; border-bottom: 1px solid #6a4a2a; padding-bottom: 6px; }
+.claims-note p { margin: 4px 0; font-size: 16px; font-weight: 700; line-height: 1.15; }
+.claims-note .pin { display: none; }
+
+/* ───────────── Vote board ───────────── */
+.vote-title { position: absolute; left: 0; right: 0; top: 14px; text-align: center; pointer-events: none; }
+.vote-title h1 { margin: 0; font-family: var(--display); font-weight: 900; font-size: 58px; letter-spacing: .08em; line-height: 1; text-shadow: 0 0 24px rgba(255,80,60,.45), 0 3px 0 #2a0806; }
+.vote-title p { margin: 4px 0 0; font-size: 23px; font-style: italic; color: rgba(233,220,196,.8); text-shadow: 0 2px 4px #000; }
+.vboard { position: absolute; left: 50px; right: 50px; top: 132px; height: 430px; display: grid; grid-template-columns: repeat(var(--cols, 5), var(--cw, 196px)); justify-content: center; align-content: center; gap: 14px 18px; }
+.vcard { position: relative; width: var(--cw, 196px); height: var(--ch, 262px); z-index: 0; overflow: hidden; background: #120c10; border: 2px solid rgba(233,220,196,.35);
+  box-shadow: 0 8px 20px rgba(0,0,0,.6); transition: transform .2s, box-shadow .2s, border-color .2s; }
+.vcard > .char-img { position: absolute; inset: 0 0 40px 0; width: 100%; height: auto; object-fit: cover; object-position: 50% 4%; }
+.vcard .nm { position: absolute; left: 0; right: 0; bottom: 0; height: 40px; display: grid; place-items: center; background: linear-gradient(#2a1c18, #120a0a);
+  font-family: var(--serif); font-weight: 700; font-size: 21px; border-top: 1px solid rgba(233,220,196,.35); }
+.vcard .count { position: absolute; right: 4px; top: 4px; width: 46px; height: 46px; display: grid; place-items: center; clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+  background: radial-gradient(circle, #e0443a, #8a1410); font-family: var(--display); font-weight: 900; font-size: 21px; text-shadow: 0 1px 2px #000; }
+.vcard .count:empty { display: none; }
+.vcard .voters { position: absolute; left: 6px; right: 6px; bottom: 46px; display: flex; flex-wrap: wrap; gap: 3px; }
+.vcard .voters .mini { width: 28px; height: 28px; border-radius: 50%; overflow: hidden; border: 1px solid #fff8; background: #000; animation: pop .25s; }
+@keyframes pop { from { transform: scale(0); } }
+.vcard.dead { opacity: .3; filter: grayscale(1); }
+.vcard.out { border-color: var(--frost); box-shadow: 0 0 40px rgba(160,220,255,.7); }
+.vcard.out::after { content: var(--t-vote-out, 'SENT TO THE COLD'); position: absolute; left: -10px; right: -10px; top: 42%; padding: 6px 0; text-align: center; transform: rotate(-12deg);
+  background: rgba(160,220,255,.9); color: #061624; font-family: var(--display); font-weight: 900; font-size: 15px; letter-spacing: .06em; }
+.vcard.pickable { cursor: pointer; pointer-events: auto; }
+.vcard.pickable:hover { transform: translateY(-6px); border-color: var(--orange); box-shadow: 0 0 20px rgba(255,140,60,.5); }
+.vcard.picked { transform: translateY(-10px); border-color: var(--orange-hot); box-shadow: 0 0 30px rgba(255,140,60,.9); }
+.vcard.runoff { border-color: var(--orange); }
+
+/* ───────────── Claim card (cutins.js): where it lands in each scene ───────────── */
+.claim-card { right: 50px; top: 230px; bottom: auto; }
+#stage[data-scene="confront"] .claim-card { left: 30px; right: auto; top: 400px; }
+#stage[data-scene="confront"] .claim-card.at-r { left: auto; right: 262px; transform: rotate(2deg); }
+#stage[data-scene="chat"] .claim-card { right: 50%; margin-right: -230px; top: 150px; }

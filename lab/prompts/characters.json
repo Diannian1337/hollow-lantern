@@ -1,0 +1,188 @@
+[
+  {
+    "id": "vesper",
+    "name": "Vesper",
+    "name_zh": "薇丝帕",
+    "title": "Navigator",
+    "costume": "A raven mask and a black feathered cape",
+    "personality": "Calm, quiet and observant. Often feels she has seen the current moment before.",
+    "style": "Short sentences. Likes to quote numbers and bearings. Flat tone.",
+    "style_zh": "句子短。喜欢引用数字和方位。语气平淡。"
+  },
+  {
+    "id": "iggy",
+    "name": "Iggy",
+    "name_zh": "伊吉",
+    "title": "Ship's Mechanic",
+    "costume": "A welding helmet carved like a jack-o'-lantern",
+    "personality": "Warm, talkative, loves a joke. Stutters when nervous.",
+    "style": "Uses machine and plumbing metaphors. Now and then says \"This is like a leaky pipe.\"",
+    "style_zh": "爱用机械和管道作比喻。偶尔会说：“这就像一根漏水的管子。”",
+    "signature_zh": ["漏水的管子"],
+    "signature": [
+      "leaky pipe"
+    ]
+  },
+  {
+    "id": "morrow",
+    "name": "Morrow",
+    "name_zh": "茉萝",
+    "title": "Ship's Pharmacist",
+    "costume": "A plague-doctor beak mask",
+    "personality": "Polite and rational. Avoids talking about herself.",
+    "style": "Medical vocabulary with a dry sense of humor.",
+    "style_zh": "用医学词汇说话，带点冷幽默。"
+  },
+  {
+    "id": "cass",
+    "name": "Cass",
+    "name_zh": "卡斯",
+    "title": "Stowaway kid",
+    "costume": "A little bedsheet ghost with no visible feet",
+    "personality": "Innocent and curious. Asks strange questions.",
+    "style": "Talks like a child, but now and then drops an oddly precise number.",
+    "style_zh": "说话像个小孩，但时不时冒出一个精确得古怪的数字。"
+  },
+  {
+    "id": "laszlo",
+    "name": "Laszlo",
+    "name_zh": "拉斯洛",
+    "title": "Captain",
+    "costume": "A vampire cape with a high collar",
+    "personality": "Commanding and arrogant. Used to giving orders.",
+    "style": "Speaks in commands, and now and then addresses someone as \"Crewman <name>\".",
+    "style_zh": "说话像下命令，偶尔称呼别人为“队员某某”。",
+    "signature_zh": ["队员"],
+    "signature": [
+      "Crewman"
+    ]
+  },
+  {
+    "id": "rue",
+    "name": "Rue",
+    "name_zh": "露",
+    "title": "Botanist",
+    "costume": "A pointed witch hat, soil on her cuffs",
+    "personality": "Gentle and mysterious. Loves plant metaphors.",
+    "style": "Soft and slow. Sometimes hums.",
+    "style_zh": "轻柔缓慢，有时会哼歌。"
+  },
+  {
+    "id": "bram",
+    "name": "Bram",
+    "name_zh": "布拉姆",
+    "title": "Security Chief",
+    "costume": "A patchwork monster mask with bolts in the neck",
+    "personality": "Gruff, suspicious of everyone, secretly soft-hearted. Trusts actions, not words.",
+    "style": "Blunt and brief. Asks \"Where were you?\" a lot. Never says please.",
+    "style_zh": "直接、简短。常问“你当时在哪儿？”从不说“请”。"
+  },
+  {
+    "id": "juno",
+    "name": "Juno",
+    "name_zh": "朱诺",
+    "title": "Radio Operator",
+    "costume": "Black cat ears and a whiskered half-mask",
+    "personality": "Quick, nosy and playful. Collects gossip and loves to be the first to know.",
+    "style": "Fast talker who now and then slips into radio slang, like \"copy that\" or \"over\".",
+    "style_zh": "语速快，偶尔冒出无线电用语，比如“收到”或“完毕”。",
+    "signature_zh": ["收到，完毕"],
+    "signature": [
+      "copy that"
+    ]
+  },
+  {
+    "id": "otto",
+    "name": "Otto",
+    "name_zh": "奥托",
+    "title": "Galley Cook",
+    "costume": "Mummy bandages, slightly stained with sauce",
+    "personality": "Cheerful and anxious. Wants everyone to get along, panics under pressure.",
+    "style": "Food comparisons all the time. Apologizes too often.",
+    "style_zh": "总拿食物打比方，道歉太多。"
+  },
+  {
+    "id": "sable",
+    "name": "Sable",
+    "name_zh": "塞布尔",
+    "title": "Lounge Singer",
+    "costume": "A skeleton bodysuit and a black lace veil",
+    "personality": "Dramatic and charming. Enjoys attention and reads people well.",
+    "style": "Theatrical and flattering; now and then calls someone \"darling\".",
+    "style_zh": "夸张、爱奉承，偶尔称呼别人“亲爱的”。",
+    "signature_zh": ["亲爱的"],
+    "signature": [
+      "darling"
+    ]
+  },
+  {
+    "id": "nell",
+    "name": "Nell",
+    "name_zh": "奈尔",
+    "title": "Ship's Archivist",
+    "costume": "A scarecrow hat and burlap patches stuffed with straw",
+    "personality": "Shy, precise and a little prim. Remembers exactly what everyone has said.",
+    "style": "Speaks softly in careful, complete sentences and quotes people's earlier words back at them. Now and then says \"For the record.\"",
+    "style_zh": "说话轻声细语，句子完整而谨慎，爱引用别人之前说过的话。偶尔会说“记录在案”。",
+    "signature_zh": ["记录在案"],
+    "signature": [
+      "for the record"
+    ]
+  },
+  {
+    "id": "fen",
+    "name": "Fen",
+    "name_zh": "芬恩",
+    "title": "Ship's Chaplain",
+    "costume": "A grim reaper hood and a cardboard scythe",
+    "personality": "Serene and kind, oddly cheerful about death. Listens more than talks.",
+    "style": "Gentle and unhurried. Talks about fate, souls and endings. Now and then says \"Peace, friend.\"",
+    "style_zh": "温和从容，谈命运、灵魂和终结。偶尔会说“愿你安宁，朋友。”",
+    "signature_zh": ["愿你安宁"],
+    "signature": [
+      "peace, friend"
+    ]
+  },
+  {
+    "id": "kit",
+    "name": "Kit",
+    "name_zh": "基特",
+    "title": "Deckhand",
+    "costume": "Red devil horns, a pointed tail and a plastic pitchfork",
+    "personality": "Hot-headed and loyal. Quick to accuse, and just as quick to say sorry.",
+    "style": "Short, punchy bursts full of sports and game metaphors. Now and then shouts \"Game on!\"",
+    "style_zh": "短促有力，爱用体育和游戏作比喻。偶尔喊一声“开赛！”",
+    "signature_zh": ["开赛"],
+    "signature": [
+      "game on"
+    ]
+  },
+  {
+    "id": "dov",
+    "name": "Dov",
+    "name_zh": "多夫",
+    "title": "Stage Magician",
+    "costume": "A headless-horseman coat, with a grinning pumpkin head carried under one arm",
+    "personality": "A smooth, playful showman who loves misdirection and openly admits it.",
+    "style": "Showman patter with card-trick and stage-magic metaphors. Now and then says \"Watch the hands.\"",
+    "style_zh": "魔术师式的串场，爱用纸牌戏法和舞台魔术作比喻。偶尔会说“看好我的手。”",
+    "signature_zh": ["看好我的手"],
+    "signature": [
+      "watch the hands"
+    ]
+  },
+  {
+    "id": "zara",
+    "name": "Zara",
+    "name_zh": "扎拉",
+    "title": "Purser",
+    "costume": "A spider-queen crown and a cape with eight velvet legs",
+    "personality": "Sharp and businesslike. Keeps score of every favor and every debt.",
+    "style": "Talks in prices, debts and deals. Now and then says \"That will cost you.\"",
+    "style_zh": "说话离不开价钱、债务和交易。偶尔会说“这可是要付出代价的。”",
+    "signature_zh": ["要付出代价"],
+    "signature": [
+      "that will cost you"
+    ]
+  }
+]

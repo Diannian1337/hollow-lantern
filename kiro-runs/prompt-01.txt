@@ -1,0 +1,9 @@
+Build the Hollow Lantern desktop app described in the spec .kiro/specs/desktop-app (requirements.md, design.md, tasks.md). First read every file in .kiro/steering, then the three spec files, then game-ui/README.md and lab/README.md.
+
+Then implement tasks.md in order, starting with task 1. Rules:
+- Work only in desktop/ and .kiro/. lab/ and game-ui/ are read-only: other agents are editing them right now. If the desktop app needs a change there, write it in desktop/NOTES-for-game-ui.md and work around it.
+- Never open, print or copy lab/.env (it holds a real API key).
+- Write every file in English. Write your final summary in Chinese.
+- Write the pure modules test-first. Run npm test in desktop/ after each task and tick a task in tasks.md only when its "Done when" check passes.
+- You are running headless: nobody can answer questions during this run. Make reasonable choices, note them in desktop/README.md, and keep going.
+- Do tasks 1 to 5 now. When task 5 is done (or if you are blocked), stop before task 6 (the Checkpoint) and end with a summary in Chinese: what was built, which checks passed, what failed, and what the user should try (cd desktop, npm start).

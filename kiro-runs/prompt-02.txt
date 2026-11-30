@@ -1,0 +1,10 @@
+Continue building the Hollow Lantern desktop app from the spec .kiro/specs/desktop-app. Tasks 1 to 5 are done and ticked. First read every file in .kiro/steering, the three spec files, desktop/README.md, desktop/NOTES-for-game-ui.md and the current code in desktop/src, desktop/test, desktop/contract and desktop/e2e.
+
+The user ran the Checkpoint (task 6): they started the app with npm.cmd start, played, and said it looks fine. Tick task 6, then implement tasks 7 to 14 in order. Rules:
+- Work only in desktop/ and .kiro/. lab/ and game-ui/ are read-only: other agents are editing them right now. If the desktop app needs a change there, write it in desktop/NOTES-for-game-ui.md and work around it.
+- Never open, print or copy lab/.env (it holds a real API key). Do not use any real Anthropic key for tests: test the key check with fakes and an obviously invalid key only. Leave every check that needs a real key to the user's manual checklist.
+- Write every file in English. Write your final summary in Chinese.
+- In PowerShell use npm.cmd. Write the pure modules test-first. Run npm test in desktop/ after each task, and npm run test:contract after anything that touches starting the server. Tick a task in tasks.md only when its "Done when" check passes; if a check can only be done by a person, do everything else, tick it, and list that check in the summary.
+- For task 13, write the hooks in the format Kiro CLI 3.x uses for .kiro/hooks/*.json and check it against the Kiro docs or kiro-cli help.
+- You are running headless: nobody can answer questions during this run. Make reasonable choices, note them in desktop/README.md, and keep going.
+- Stop before task 15 (the hand-off Checkpoint) and end with a summary in Chinese: what was built, which checks passed, what failed, where the installer and the portable exe are (full paths and sizes), the manual checks the user must still do, and the notes for game-ui.

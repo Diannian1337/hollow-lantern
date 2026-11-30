@@ -1,0 +1,529 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=10
+[tool] Read desktop README and notes
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=41
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=16
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=19
+[tool] Outline NOTES file
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=58
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check repo state and desktop layout
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=72
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] List files and read check tool
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=69
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read rest of check tool and voice worker
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=95
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Find voice file references in scripts
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=71
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=21
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run unit and contract tests
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=154
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check no app running and clean env
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=95
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Build the portable exe
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=38
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Compare staged files with sources by MD5
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=272
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Find log lines and user-data override
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=102
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read e2e spec for selectors
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=35
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Find settings page element ids
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=294
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Find language option in game UI
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=72
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=22
+[tool] status: Completed
+[tool] Find in-game options entry points
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=100
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=23
+[tool] Find in-game settings button
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=45
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Inspect opening and voice page code
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=555
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check playwright-core and log messages
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=107
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the driver script (in %TEMP%, deleted afterwards).
+[tool] Write File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=3387
+[tool] status: Completed
+[tool] Check page element ids
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=51
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Run A first (the main run, includes step 2).
+[tool] Run main release test on portable
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=36
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read proxy fetch and protocol code
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=108
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Test whether protocol request signal aborts
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=366
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Test webRequest events for aborted requests
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=288
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Test tagging requests with a header
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=208
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Locate protocol wiring in main.js
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=229
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=40
+[tool] Read stripHopByHop
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=46
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the new module.
+[tool] Write File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=447
+[tool] status: Completed
+[tool] Wire request signal into proxy handler
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=397
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Wire abort registry in main.js
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=174
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run unit tests
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=780
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run unit tests
+[tool] Show failing test details
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=60
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Show failing test details
+Name clash with the later `const headers` for the response; rename mine.
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=27
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Rerun unit tests
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=184
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run unit and contract tests
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=83
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=492
+[tool] status: Completed
+[tool] Run end-to-end tests on staged game
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=69
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run end-to-end tests on staged game
+[tool] Rerun end-to-end tests
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=80
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Rerun end-to-end tests
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Inspect window bounds from source app
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=260
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run e2e without the new abort test
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=115
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Diagnose window after an aborted request
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=238
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=131
+[tool] status: Completed
+[tool] Find tests expecting rejections
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=61
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run unit, contract and e2e tests
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=230
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run unit, contract and e2e tests
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Diagnose the 16:9 failure
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=151
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Diagnose the 16:9 failure
+[tool] Show e2e diagnostic output
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=56
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Show e2e diagnostic output
+[tool] Run only the 16:9 test
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=77
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run only the 16:9 test
+[tool] Run e2e with diagnostics
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=87
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Repeat e2e to check flakiness
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=78
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=158
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=53
+[tool] status: Completed
+Now update the loopback-fetch comment (module kept), then rerun tests and rebuild.
+[tool] Replace in File
+[tool] status: Pending
+[tool] Run unit and contract tests
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=316
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] status: Failed: Run unit and contract tests
+[tool] Check leftover processes and recent source edits
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=135
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Show contract test failure details
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=72
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Rerun contract test
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=47
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Find what is loading the CPU
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=90
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Rebuild the portable exe with the fix
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=68
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Recheck staged MD5s against sources
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=222
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the release runs on the new exe: A first.
+[tool] Run main release test on new portable
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=41
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run cold-start, double-launch and no-voice tests
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=140
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check leftover folders and processes
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=140
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check which tests leak temp folders
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=155
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Identify origin of temp folders
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=94
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Delete throwaway test temp folders
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=82
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read design refs and task list tail
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=127
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=43
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Append task 21 to tasks.md
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=479
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Check en dash encoding in tasks.md
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=88
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Fix the en dash in task 21
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=66
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=369
+[tool] status: Completed
+[tool] Get staged size and README references
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=153
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Update simple README facts
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=142
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Update build size line
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=123
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the Character voices paragraph and the e2e row.
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Add abort check to e2e row
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=326
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the "What was checked" entry for task 21.
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=161
+[tool] status: Completed
+[tool] Locate release results section lines
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=84
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=21
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=989
+[tool] status: Completed
+[tool] Correct run 8 notes in README
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=178
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Find module lists mentioning loopback-fetch
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=82
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Final unit, contract and e2e runs
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=100
+[tool] status: InProgress
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: Completed
+Cleanup and final state check.
+[tool] Remove temp files and verify clean state
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=87
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+## 总结
+
+game-ui 的语音 worker 在打包版里能正常运行：它在 Electron 的 utilityProcess 中成功加载 onnxruntime-node 并能出声，game-ui 自带的 `voice-server-check.mjs` 对打包版的端口全部通过。但通过 hollow://game 做的中断检查一开始失败了，原因在桌面壳，不在 game-ui。我在 desktop/ 里修好了，并重新打包、重跑了发布测试。
+
+**发现并修复的问题**：Electron 45 里，页面中断 fetch 时，`protocol.handle` 收到的 `req.signal` 不会触发。我用一个临时 Electron 脚本确认了这一点：页面 0.3 秒就收到 AbortError，3 秒后 signal 仍未中断。结果是代理一直不关闭到游戏服务器的连接，被跳过的语音行照样生成，下一句因此推迟了整整一句的时间。
+- 修法：新增 `src/request-aborts.js`。它只作用于 `hollow://game/*` 的 webRequest，给每个请求加一个带请求 id 的内部头，代理读取后删掉，这个头不会传到服务器。webRequest 报 `net::ERR_ABORTED` 时，就中断对应的上游请求。
+- 改动的文件：`protocol.js`（新增 `requestSignal`；已中断的请求返回一个没人读的 204）和 `main.js`。
+- `verify-package.mjs` 现在要求包里必须有 `game-ui/server/voice/worker.js`。
+- 新增单元测试和一个 e2e 测试（页面丢弃的语音行不再生成）。
+- `src/loopback-fetch.js` 保留，只更新了注释。
+
+**测试**：`npm test` 178 个、`test:contract` 11 个、`test:e2e` 12 个全部通过，`npm run dist` 通过。
+- 暂存的 1504 个文件（game-ui 184、lab 1320）与源文件 MD5 全部一致，worker.js 在包里。
+- NOTES 第 13 项已标记为解决，并写入新的中断检查结果。
+- README、design.md 已更新，tasks.md 新增了任务 21。
+
+**发布测试（第 9 轮，便携版，临时用户数据目录，只跑 Mock，无任何密钥）**
+
+| 项 | 结果 | 时间 |
+|---|---|---|
+| a 冷启动首次运行 | 通过：首次设置窗口自动打开，"以离线模式游玩"可关闭它；解包目录里有 worker.js | 启动图 0.46 s，"game server ready" 9.7 s，标题 10.6 s |
+| b 游玩 | 通过：英文标题无中文；三家 AI 都无密钥，模型正确；12 次点击出现 12 句不同台词；游戏中可切换到中文 | |
+| d 两次启动相隔 10 s | 通过：只有 1 个窗口、1 个服务器；第二个启动器自行退出（退出码 0） | ready 11.3 s |
+| e 干净退出（5 次） | 通过：退出码 0，无残留进程，无残留解包目录 | 退出后 2.3 到 3.3 s |
+| n 语音开启 | 通过：`voice: true` | |
+| o 英文新游戏有语音 | 通过：7 段 WAV，`play()` 全部成功 | 首段在开始后 2.1 s |
+| p 中文游戏无声 | 通过：只有预热请求 | |
+| q `GAME_UI_VOICE=0` | 通过：无语音滑块，开场正常播放 | ready 8.8 s |
+| r 赛后复盘（中、英） | 通过：8 张角色卡，3 个标签页都有内容 | 41 s / 50 s |
+| s 语音日志 | 通过：模型 2798 ms 就绪（6 线程） | |
+| 语音检查（经 hollow://game） | 通过：三个重叠请求都是 200；同时 `/api/status` 最慢 40 ms | |
+| voice-server-check.mjs（对打包版端口） | 全部通过 | |
+| 中断检查 | 修复后通过：C 在 22.4 s 完成，不中断的对照组是 31.7 s；修复前失败 | |
+
+五次冷启动：启动图 0.31 到 0.46 s，"game server ready" 8.8 到 9.7 s，标题 9.9 到 10.6 s。
+
+**dist 文件**：`C:\Users\Diannian\Desktop\Kiroween\desktop\dist\HollowLantern-0.1.0-portable.exe`，250.7 MB（262,924,084 字节，MD5 `093135f89ce30a2c4ef6467417afce4b`）。dist 里只有这一个文件。临时脚本和用户数据目录都已删除，没有残留进程。
+
+**未能验证或需要注意的**：
+- 测试期间电脑很忙，其他程序占用 54% 到 94% 的 CPU，所以启动和语音时间都比第 8 轮慢（第 8 轮为 6.0 到 8.5 s）。在空闲电脑上的时间没有测到。
+- 用了 worker 之后，服务器进程内存升到 1.3 到 1.5 GB（工作集），第 8 轮只有 669 MB。我已写进 NOTES 第 14 项供 game-ui 负责人参考，README 里的"约 1 GB"也改成了 1.3 到 1.5 GB。
+- e2e 的 16:9 测试连续三次读到宽度为 0 的窗口，之后两次都通过，期间没有改动任何窗口相关代码。原因不明，可能和电脑负载有关；现在失败信息里会带上窗口状态。
+- c、f 到 m 行与本次改动无关，没有重跑，沿用第 8 轮结果。
+- 语音实际听起来如何、开着杀毒软件时的启动时间，都无法在无人值守的环境下验证。[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=380
+
+EXIT=0 

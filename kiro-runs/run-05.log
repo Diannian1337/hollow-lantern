@@ -1,0 +1,275 @@
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=10
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=37
+[tool] status: Completed
+[tool] Grep Search
+[tool] status: InProgress
+[tool] Read File
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=34
+[tool] status: Completed
+[tool] status: Completed
+[tool] Grep Search
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=19
+[tool] status: Completed
+[tool] Grep Search
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=43
+[tool] status: Completed
+[tool] Grep Search
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=38
+[tool] status: Completed
+[tool] Grep Search
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=16
+[tool] status: Completed
+[tool] Grep Search
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=70
+[tool] status: Completed
+Now rewrite both strings.
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=133
+[tool] status: Completed
+[tool] Grep Search
+[tool] status: InProgress
+[tool] List Directory
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=53
+[tool] status: Completed
+[tool] status: Completed
+[tool] Grep Search
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=40
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=312
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=126
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Tests pass. Now the build.
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=45
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now compare the MD5 hashes of source, staged and packaged copies.
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=129
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] List Directory
+[tool] status: InProgress
+[tool] List Directory
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=52
+[tool] status: Completed
+[tool] status: Completed
+[tool] Grep Search
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=80
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=18
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=89
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Grep Search
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=134
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=22
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=42
+[tool] status: Completed
+[tool] Grep Search
+[tool] status: InProgress
+[tool] Grep Search
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=50
+[tool] status: Completed
+[tool] status: Completed
+[tool] Grep Search
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=372
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=23
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=98
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=135
+[tool] status: Completed
+[tool] Grep Search
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=148
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=1713
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=59
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=58
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=86
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=32
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=64
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=235
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=120
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=81
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=720
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=66
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=35
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=37
+[tool] status: Completed
+[tool] Grep Search
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=34
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=46
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run Command
+三项都完成了：Settings 里那句让玩家去改 AI 的提示已重写，`npm.cmd run dist` 重建成功，发布测试 a/b/d/e、zip 冷启动和新增的 DeepSeek 检查全部通过。改完后 `npm.cmd test`（156 项）和 `npm.cmd run test:contract`（9 项）都通过。
+
+## 修改了什么
+
+**1. Settings 提示（NOTES 第 9 项）**
+- `desktop/src/shell/strings.js` 里的 `settings.aiNote` 中英文都重写了，不再要求玩家去 Options 切换 AI。
+  - 英文：Save a key for any one of the three and the game uses that AI. With keys for several, Claude comes first, then DeepSeek, then GPT; another one can be picked on the title screen (Options → Game → AI). With no key at all, the game plays offline (Mock).
+  - 中文：为三家中的任意一家保存密钥，游戏就会使用那家的 AI。保存了多家密钥时，依次优先使用 Claude、DeepSeek、GPT；也可以在标题画面的“设置 → 游戏 → AI”中改选。没有任何密钥时，游戏以离线模式运行。
+- 现有测试里没有检查这段文字的，所以没有测试需要改。
+- `desktop/NOTES-for-game-ui.md` 第 9 项已标为已解决，写明 game-ui 现在由 `effectiveProvider` 自己选 AI。
+- `desktop/README.md` 中“添加 API 密钥”第 4 步和手工检查第 2 步也按新行为改了。
+
+**2. 重建与校验**
+三个文件的 staged 副本、`dist/win-unpacked` 里的打包副本都和源文件一致，MD5 与你给的值相同：
+
+| 文件 | MD5 |
+|---|---|
+| `lab/src/llm.js` | 7f7442b4e070a65a7ba6465bf76381a0 |
+| `game-ui/public/js/main.js` | def4896426ce3eeab3254c9254bedbfa |
+| `game-ui/public/js/menus.js` | 30de8b8b81fb4c1b90a48afa62cf3d5b |
+
+两个 README 按白名单本来就不打包。新的英文提示也确认已在 app.asar 里。
+
+## Release test（新构建，只用 Mock 和假密钥）
+
+| 检查 | 结果 | 时间 |
+|---|---|---|
+| a. Portable 冷启动 | 通过：出现启动画面；首次运行的 Settings 为中文，3 个密钥框，显示新提示；点 Play offline 关闭 | 启动画面 0.18 s，game server ready 15.7 s，标题 17.5 s |
+| b. 游玩（portable） | 通过：语言 简体中文 → English → 简体中文，标题的 AI 行随之切换，没有混排；Mock 观战打到第 2 天（44 条，看到 4 句对白）；Mock 新游戏：开场后进入第 1 天讨论（8 句）；三家都无密钥；日志无 ERROR | |
+| d. 间隔 10 s 启动两次 | 通过：只有 1 个窗口、1 个游戏服务；第二个启动器自行退出；无错误 | ready 16.0 s，第二个启动器 20.3 s 后退出 |
+| e. 干净退出（每次运行后都查） | 通过：日志有 "game server stopped; quitting"；没有残留进程，也没有残留的 `nsXXXX.tmp\app` | 1.6–3.4 s |
+| f. Zip 冷启动 | 通过：解压 13 s；首次运行 Settings、Play offline、与 b 相同的游玩测试 | ready 0.9 s，标题 2.8 s |
+| g. 只保存一个假 DeepSeek 密钥 | 通过：保存后服务重启，标题显示“AI：deepseek-flash”（英文为 “AI: deepseek-flash”），没有“未找到 API 密钥”；`/api/status` 中只有 DeepSeek 的 `hasKey` 为 true；`settings.json` 和日志里都没有明文密钥；没有开局 | |
+| h. 英文 Settings 提示 | 通过：游戏切到英文后按 Ctrl+Comma，Settings 全英文，显示新提示 | |
+
+标题时间里含一个固定 1.5 s 的菜单动画等待。g 和 h 是在解压后的 zip 版上测的。表格已写进 `desktop/README.md` 的 Release test 一节。测试用的临时文件夹（脚本、各次的 user-data、解压目录）都已删除，没有残留进程。
+
+## dist 文件
+
+| 文件 | 大小 |
+|---|---|
+| `C:\Users\Diannian\Desktop\Kiroween\desktop\dist\HollowLantern-Setup-0.1.0.exe` | 125,920,725 字节（120.1 MB） |
+| `C:\Users\Diannian\Desktop\Kiroween\desktop\dist\HollowLantern-0.1.0-portable.exe` | 115,027,722 字节（109.7 MB） |
+| `C:\Users\Diannian\Desktop\Kiroween\desktop\dist\HollowLantern-0.1.0-win-x64.zip` | 154,923,603 字节（147.7 MB） |
+
+## 未能验证的部分
+- 按要求没有重跑 c（热启动、窗口位置恢复）和安装包冷启动，表里这两行是上一次构建的结果。
+- 没有用真实的 DeepSeek 或 Anthropic 密钥打过真实对局。
+- 通过 CDP 发的 Ctrl+Comma 打不开 Settings（CDP 的按键不会触发 `before-input-event`），h 改用 Windows SendKeys 完成。真人按键是否正常还需要人工确认。
+- 工作区不是 git 仓库，无法用 git 核对改动范围。我只改了 `desktop/src/shell/strings.js`、`desktop/README.md` 和 `desktop/NOTES-for-game-ui.md`。[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=373
+

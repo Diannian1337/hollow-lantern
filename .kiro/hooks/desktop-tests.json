@@ -1,0 +1,28 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Desktop unit tests after a save",
+      "description": "Runs the desktop shell's unit tests (Node's test runner, no Electron) whenever the agent saves or edits a file under desktop/src, desktop/scripts or desktop/test. Plain node instead of npm, because PowerShell may block npm.ps1.",
+      "trigger": "PostFileSave",
+      "matcher": "(^|[\\\\/])desktop[\\\\/](src|scripts|test)[\\\\/].*\\.(m?js|cjs|html|css)$",
+      "action": { "type": "command", "command": "node --test \"desktop/test/**/*.test.mjs\"" },
+      "timeout": 120
+    },
+    {
+      "name": "Desktop unit tests after a new file",
+      "description": "Same as above when the agent creates a file there.",
+      "trigger": "PostFileCreate",
+      "matcher": "(^|[\\\\/])desktop[\\\\/](src|scripts|test)[\\\\/].*\\.(m?js|cjs|html|css)$",
+      "action": { "type": "command", "command": "node --test \"desktop/test/**/*.test.mjs\"" },
+      "timeout": 120
+    },
+    {
+      "name": "Desktop contract test after a spec task",
+      "description": "After any spec task finishes, starts the real game-ui/server.js the way the desktop shell does and plays a short Mock game over its API (no API key, no network), so drift between game-ui, lab and the desktop shell shows up at once.",
+      "trigger": "PostTaskExec",
+      "action": { "type": "command", "command": "node --test desktop/contract/server.contract.mjs" },
+      "timeout": 180
+    }
+  ]
+}

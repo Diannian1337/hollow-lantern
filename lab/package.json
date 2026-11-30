@@ -1,0 +1,16 @@
+{
+  "name": "hollow-lantern-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hollow Lantern AI Lab: a 6-player werewolf game for tuning LLM prompts",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.6.0"
+  }
+}

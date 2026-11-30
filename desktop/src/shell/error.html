@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Hollow Lantern</title>
+  <link rel="stylesheet" href="shell.css">
+</head>
+<body class="error-page">
+  <main class="panel">
+    <h1 id="title"></h1>
+    <p id="what"></p>
+    <p id="reason" class="reason"></p>
+    <p id="status" class="note" role="status"></p>
+    <footer>
+      <button type="button" id="retry" class="primary" data-t="error.tryAgain"></button>
+      <button type="button" id="logs" data-t="error.openLogs"></button>
+      <span class="spacer"></span>
+      <button type="button" id="quit" data-t="error.quit"></button>
+    </footer>
+  </main>
+  <script type="module" src="error.js"></script>
+</body>
+</html>

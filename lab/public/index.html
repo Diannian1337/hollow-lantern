@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hollow Lantern · AI Debug Console</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Top bar: title, model, key status, usage stats -->
+  <header class="topbar">
+    <div class="brand">Hollow Lantern · AI Debug Console</div>
+    <div class="pill" title="Model used by the current game (the server default when there is no game)">Model <b id="model-name" class="mono">—</b></div>
+    <div id="key-status" class="pill">Loading status…</div>
+    <div class="spacer"></div>
+    <div class="stats" title="Cumulative usage for the current game">
+      <div class="stat"><span class="k">Calls</span><span class="v" id="st-calls">0</span></div>
+      <div class="stat"><span class="k">Input</span><span class="v" id="st-in">0</span></div>
+      <div class="stat"><span class="k">Cache write</span><span class="v" id="st-cw">0</span></div>
+      <div class="stat"><span class="k">Cache read</span><span class="v" id="st-cr">0</span></div>
+      <div class="stat"><span class="k">Output</span><span class="v" id="st-out">0</span></div>
+      <div class="stat" title="Cache read ÷ (Input + Cache read + Cache write)"><span class="k">Hit rate</span><span class="v" id="st-hit">—</span></div>
+      <div class="stat"><span class="k">Est. cost</span><span class="v accent" id="st-cost">$0.0000</span></div>
+    </div>
+  </header>
+
+  <!-- Tabs -->
+  <nav class="tabs">
+    <button type="button" class="tab active" data-tab="game">Game</button>
+    <button type="button" class="tab" data-tab="prompts">Prompts</button>
+  </nav>
+
+  <!-- Global banner (errors / notices) -->
+  <div id="banner" class="banner" hidden>
+    <span id="banner-text"></span>
+    <button type="button" id="banner-close" class="banner-close" title="Close">×</button>
+  </div>
+
+  <main class="main">
+    <!-- ============ Game ============ -->
+    <section id="tab-game" class="tab-panel game-grid">
+      <!-- Left column: new-game form, controls, seats -->
+      <aside class="col col-left">
+        <section class="card">
+          <div class="card-title">New game</div>
+          <form id="new-game-form" autocomplete="off">
+            <div class="field-row">
+              <label class="field">
+                <span>Mode</span>
+                <select id="f-mode">
+                  <option value="auto">All AI</option>
+                  <option value="player">I'll play</option>
+                </select>
+              </label>
+              <label class="field">
+                <span title="Roles for each size: src/roles.js (SETUPS)">Players</span>
+                <select id="f-players">
+                  <option value="8">8 (quick)</option>
+                  <option value="10" selected>10 (standard)</option>
+                  <option value="12">12 (large)</option>
+                </select>
+              </label>
+            </div>
+            <div class="field-row">
+              <label class="field">
+                <span>Seed</span>
+                <input id="f-seed" type="number" step="1" placeholder="Blank = random">
+              </label>
+              <label class="field">
+                <span title="Each character may challenge once per day. In each round everyone decides at once and rates their evidence; challenges run strongest evidence first. The vote starts when a round has no challenge left to run, or when this many challenges have happened">Max challenges/day</span>
+                <input id="f-rounds" type="number" min="1" max="8" step="1" value="5">
+              </label>
+            </div>
+            <div class="field-row">
+              <label class="field">
+                <span>Effort</span>
+                <select id="f-effort">
+                  <option value="low">low</option>
+                  <option value="medium" selected>medium</option>
+                  <option value="high">high</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Provider</span>
+                <select id="f-provider">
+                  <option value="anthropic">Anthropic</option>
+                  <option value="deepseek">DeepSeek (flash)</option>
+                  <option value="openai">OpenAI (GPT Luna)</option>
+                  <option value="mock">Mock</option>
+                </select>
+              </label>
+            </div>
+            <button type="submit" id="btn-new" class="btn primary block">New game</button>
+          </form>
+        </section>
+
+        <section class="card">
+          <div class="btn-row">
+            <button type="button" id="btn-step" class="btn" disabled>Step</button>
+            <button type="button" id="btn-auto" class="btn" disabled>Auto-run</button>
+          </div>
+          <label class="check">
+            <input type="checkbox" id="show-truth" checked>
+            <span>Show truth</span>
+            <span class="muted small">Roles · Inner thoughts · Night actions</span>
+          </label>
+        </section>
+
+        <section class="card">
+          <div id="phase" class="phase">No game started yet</div>
+          <div id="game-meta" class="muted small meta"></div>
+          <div id="winner" class="winner" hidden></div>
+        </section>
+
+        <div id="seats" class="seats"></div>
+      </aside>
+
+      <!-- Center column: log + player actions -->
+      <section class="col col-center">
+        <!-- Shown when the Anthropic API could not be reached and the game stopped -->
+        <div id="halt-box" class="halt-box" role="alert" hidden>
+          <div class="halt-head">
+            <b id="halt-title"></b>
+            <button type="button" id="halt-retry" class="btn primary">Retry</button>
+          </div>
+          <div id="halt-hint" class="halt-hint"></div>
+          <div id="halt-where" class="halt-where"></div>
+          <div id="halt-detail" class="halt-detail mono"></div>
+        </div>
+        <div id="feed" class="feed">
+          <div id="feed-list"></div>
+          <div id="feed-spinner" class="spinner-line" hidden><span class="spin"></span>Spirits are whispering…</div>
+        </div>
+        <div id="bottom" class="bottom" hidden>
+          <div id="player-area" class="player-area" hidden>
+            <div class="pa-head">
+              <b id="pa-label"></b>
+              <span id="pa-hint" class="muted"></span>
+            </div>
+            <div id="pa-speak" class="pa-speak">
+              <textarea id="pa-text" rows="3" placeholder="Type what you want to say (Ctrl+Enter to send)"></textarea>
+              <button type="button" id="pa-send" class="btn primary">Speak</button>
+            </div>
+            <div id="pa-options" class="pa-options"></div>
+          </div>
+          <div id="knowledge" class="knowledge" hidden>
+            <div class="card-title">Your private info</div>
+            <ul id="knowledge-list"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right column: call inspector -->
+      <aside class="col col-right">
+        <div class="col-title">Call inspector</div>
+        <div id="inspector-body" class="inspector-body"></div>
+      </aside>
+    </section>
+
+    <!-- ============ Prompts ============ -->
+    <section id="tab-prompts" class="tab-panel prompts-grid" hidden>
+      <aside class="col prompt-side">
+        <div class="col-title">
+          <span>Prompt files</span>
+          <button type="button" id="btn-reload-prompts" class="btn mini">Refresh</button>
+        </div>
+        <div id="prompt-list" class="prompt-list"></div>
+      </aside>
+      <section class="col prompt-main">
+        <div class="editor-head">
+          <span id="prompt-name" class="mono prompt-name">(no file selected)</span>
+          <span id="prompt-dirty" class="dirty" hidden>● Unsaved</span>
+          <span class="spacer"></span>
+          <span id="prompt-msg" class="small"></span>
+          <button type="button" id="btn-save-prompt" class="btn primary" disabled>Save</button>
+        </div>
+        <textarea id="prompt-text" class="prompt-text" spellcheck="false" disabled placeholder="Select a file on the left"></textarea>
+        <p class="note">Changes take effect on the next AI call (no restart needed). Editing rules.md / character.md makes the prompt cache get written once more. <span class="muted">(Ctrl+S to save)</span></p>
+      </section>
+    </section>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+Continue the desktop app work. Read desktop/README.md and desktop/NOTES-for-game-ui.md first.
+
+Facts: The game-ui owner fixed NOTES item 13 on 2026-11-29 at 06:40 UTC: voice synthesis now runs in a worker_threads worker (game-ui/server/voice/worker.js is new, game-ui/server/voice/index.js changed; game-ui/tools/voice-server-check.mjs is a new test tool that is not packaged). On this PC, from source, `node tools/voice-server-check.mjs http://localhost:5180` in game-ui passes every check (the server stays responsive while lines are made, and a dropped line is skipped). No node_modules change. lab/ and game-ui/ stay read-only for you.
+
+1. Rebuild with npm.cmd run dist so the package includes the worker. server/ is already staged; confirm game-ui/server/voice/worker.js is in the package and that every staged lab/ and game-ui/ file equals its source by MD5.
+
+2. Prove the worker runs inside the packaged app, where worker_threads and onnxruntime-node must load inside Electron's utilityProcess: run game-ui/tools/voice-server-check.mjs from the source folder against the packaged app's game server port, and run your voice checks through hollow://game, including the abort check. If the worker fails inside utilityProcess, report the exact error and do not work around it in game-ui.
+
+3. Keep src/loopback-fetch.js. If step 2 passes, mark NOTES item 13 resolved and record the new abort-check result.
+
+4. Run the release test on the new portable with a throwaway user-data folder, Mock games and fake keys only: a, b, d, e, n, o, p, q, r, s as in run 8. Report the exe size and cold-start times, update the Release test table in desktop/README.md, and add task 21 for this in .kiro/specs/desktop-app/tasks.md. Only the portable exe may remain in desktop/dist.
+Rules: work only in desktop/ (and .kiro/ if a spec note is needed). lab/ and game-ui/ are read-only: other agents are editing them. Never open, print or copy lab/.env, and use no real Anthropic key (Mock games only). In PowerShell use npm.cmd. Run npm.cmd test and npm.cmd run test:contract after any code change, and rebuild with npm.cmd run dist if anything in the app or the build config changed. Quit every copy of the app you start, and delete any throwaway user-data or install folders you created. Files in English. You are headless: nobody can answer questions; make reasonable choices and keep going. When done, stop and end with a summary in Chinese: the Release test table, what you fixed, the dist file names with full paths and sizes, and anything you could not verify.

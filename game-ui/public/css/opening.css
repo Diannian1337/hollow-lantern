@@ -1,0 +1,58 @@
+/* The opening (opening.js): wake-up on a black screen, the ship's AI on the bridge, the crew walking in,
+   a private word from the AI, then static. */
+
+.op-layer { z-index: 5; }
+
+.op-skip { position: absolute; right: 34px; top: 28px; z-index: 3; height: 44px; padding: 0 22px; border: 1px solid rgba(233,220,196,.45);
+  background: rgba(10,6,8,.6); color: #e9dcc4; font-family: var(--serif); font-weight: 700; font-size: 22px; letter-spacing: .06em; cursor: pointer;
+  clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%); transition: background .2s, color .2s; animation: fadeIn 1s .6s both; }
+.op-skip:hover { background: rgba(232,116,42,.85); color: #140a06; }
+
+/* 1. Wake: black, a slow red alarm pulse, typed lines */
+.op-black { position: absolute; inset: 0; background: #000; display: grid; place-items: center; transition: opacity .9s; }
+.op-black::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 120%, rgba(200,30,20,.35), transparent 60%);
+  animation: opAlarm 2.4s ease-in-out infinite; pointer-events: none; }
+.op-black.out { opacity: 0; }
+@keyframes opAlarm { 0%, 100% { opacity: 0; } 45% { opacity: 1; } }
+.op-lines { position: relative; width: 1000px; text-align: center; }
+.op-lines p { margin: 0 0 26px; font-family: var(--serif); font-weight: 600; font-size: 38px; line-height: 1.4; color: #e9dcc4; text-shadow: 0 0 18px rgba(255,120,60,.25); }
+.op-lines p:first-child { color: #ff6a52; letter-spacing: .08em; }
+.op-loop { position: absolute; left: 0; right: 0; top: 560px; text-align: center; font-family: var(--display); font-weight: 900; font-size: 64px;
+  letter-spacing: .3em; color: #7fe3ff; text-shadow: 0 0 30px rgba(127,227,255,.6); opacity: 0; }
+.op-loop.on { animation: opLoopIn 1.2s ease-out both; }
+@keyframes opLoopIn { 0% { opacity: 0; filter: blur(12px); transform: scale(1.2); } 60% { opacity: 1; } 100% { opacity: 1; filter: none; transform: none; } }
+
+/* 2-4. The ship's AI: a ring with an eye, floating above the bridge */
+.op-holo { position: absolute; left: 50%; top: 120px; width: 400px; height: 400px; margin-left: -200px; transition: transform 1s ease, opacity 1s, filter 1s;
+  filter: drop-shadow(0 0 18px rgba(127,227,255,.65)); animation: opHoloIn 1.6s ease-out both; mix-blend-mode: screen; }
+.op-holo svg { width: 100%; height: 100%; overflow: visible; }
+.op-holo .spin { transform-origin: 200px 200px; animation: spin 40s linear infinite; }
+.op-holo .spin2 { transform-origin: 200px 200px; animation: spin 18s linear infinite reverse; }
+.op-holo .pupil { animation: opLook 7s ease-in-out infinite; }
+.op-holo .lid { animation: opBlink 6s ease-in-out infinite; transform-origin: 200px 200px; }
+.op-holo.docked { transform: translate(560px, -40px) scale(.42); opacity: .8; }
+.op-holo.close { transform: translateY(40px) scale(1.25); filter: drop-shadow(0 0 30px rgba(127,227,255,.9)); }
+@keyframes opHoloIn { from { opacity: 0; transform: scale(.6); filter: blur(10px); } }
+@keyframes opLook { 0%, 100% { transform: translateX(0); } 30% { transform: translateX(-14px); } 60% { transform: translateX(12px); } }
+@keyframes opBlink { 0%, 46%, 50%, 100% { transform: scaleY(1); } 48% { transform: scaleY(.08); } }
+
+/* The AI's lines: cool, a touch of scanline */
+.dlg.ship .text { color: #d6f6ff; text-shadow: 0 0 12px rgba(127,227,255,.45), 0 2px 3px #000; }
+.dlg.ship .plate .rest { color: #d6f6ff; }
+.op-crew { animation: figIn .5s ease-out; }
+
+/* 4. Alone with the AI: the room goes dark around the player */
+#stage.op-private #bg { filter: brightness(.35) saturate(.6); transition: filter 1.2s; }
+
+/* 5. Static: the scene shakes and splits under snow, then cuts to black */
+.op-glitch { position: absolute; inset: 0; overflow: hidden; animation: opGlitchEnd 1.15s steps(1) both; }
+.op-glitch .noise { position: absolute; inset: -60px; background-size: 200px 200px; mix-blend-mode: screen; animation: opNoise .12s steps(2) infinite, opSnow 1.15s ease-in both; }
+@keyframes opSnow { 0% { opacity: .15; } 50% { opacity: .45; } 80% { opacity: .8; } 100% { opacity: .9; } }
+#stage.op-glitching #bg, #stage.op-glitching #scene, #stage.op-glitching #dialogue, #stage.op-glitching #hud { animation: opShake .18s steps(2) infinite; }
+@keyframes opShake { 0% { transform: translate(0, 0); filter: none; } 50% { transform: translate(-22px, 5px); filter: hue-rotate(80deg) saturate(2.2) contrast(1.3); } 100% { transform: translate(14px, -7px); filter: brightness(1.6) contrast(1.4); } }
+.op-glitch .bars { position: absolute; inset: 0; z-index: 2;
+  background: repeating-linear-gradient(0deg, rgba(127,227,255,.18) 0 3px, transparent 3px 9px), linear-gradient(90deg, rgba(255,40,60,.25), transparent 30%, transparent 70%, rgba(40,200,255,.25));
+  animation: opBars .2s steps(3) infinite; }
+@keyframes opNoise { 0% { transform: translate(0, 0); } 50% { transform: translate(-30px, 20px); } 100% { transform: translate(20px, -30px); } }
+@keyframes opBars { 0% { transform: translateY(0) skewX(0); } 33% { transform: translateY(-40px) skewX(6deg); } 66% { transform: translateY(30px) skewX(-4deg); } }
+@keyframes opGlitchEnd { 0% { background: transparent; } 84% { background: transparent; } 85% { background: #000; } 100% { background: #000; } }

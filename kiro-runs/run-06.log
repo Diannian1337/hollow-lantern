@@ -1,0 +1,614 @@
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=8
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=63
+[tool] status: InProgress
+[sandbox] Sandbox is off; network policy is not enforced by the local sandbox.
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=73
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] Read File
+[tool] status: InProgress
+[tool] Read File
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=87
+[tool] status: Completed
+[tool] status: Completed
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=111
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=138
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=85
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=68
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=225
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=338
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Starting with the shell code: preload bridge, IPC guard, and wiring.
+[tool] Write File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=360
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=305
+[tool] status: Completed
+Also fix the header comment of shell-windows.js, then window.js additionalArguments.
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=503
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=54
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=324
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run Command
+I'll use the edit tool instead (nothing was written).
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=317
+[tool] status: Completed
+Now the build config: portable only.
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=40
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=200
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=390
+[tool] status: Completed
+Now verify-package: drop the installer and zip parts.
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=434
+[tool] status: Completed
+Packaging test update:
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=338
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=31
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run Command
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=145
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the game-ui edits (approved exception). Reading the exact lines first.
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=109
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=116
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Fine. Editing title.js:
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=426
+[tool] status: Completed
+Now Options → AI in menus.js:
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=162
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=80
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=294
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=64
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Use `.m-tab` with text "Game". Run tests, contract, e2e.
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=74
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=76
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the build.
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=115
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=73
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=41
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run Command
+The PowerShell rewrite mangled the non-ASCII characters. Fixing them:
+[tool] Read File
+[tool] status: InProgress
+[tool] status: Completed
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=45
+Using escapes so the file stays ASCII:
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=115
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+e2e passes (6 tests). Now the release test on the portable exe. Checking the Settings page IDs and the Playwright browsers first.
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=324
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=53
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=87
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+No Playwright browser download is installed; for (h) I'll drive the installed Chrome through Playwright (`channel: 'chrome'`) instead of downloading Chromium. Writing a temporary release driver:
+[tool] Write File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=2223
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=60
+[tool] status: Completed
+Run (h) first since it's quickest, then the cold run.
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=34
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+(h) passes. Now the cold portable run (a, b, f, g, e):
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=108
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+All pass. Checking the Options layout screenshot:
+[tool] Read File
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=29
+[tool] status: InProgress
+[tool] status: Completed
+The button sits under the AI row, aligned with the control. Next is the double launch (d, e):
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=83
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The window and ready-line counts are right, but the process count of 0 points at my query's quoting, not the app. Fixing the query with an encoded command and re-running (d):
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=229
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+All release checks pass. Cleaning up the throwaway folders and the driver script:
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=93
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Unit tests seem to leave `hl-clean-*`, `hl-log-*`, `hl-set-*`, `hl-stage-*` folders in %TEMP%. Checking whether that's from the tests and whether my runs added to it:
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=143
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The logger, settings-store and stage-game tests create temp folders and never remove them (about 40 per `npm test` run). That's in `desktop/`, so I'll fix it with an `after()` cleanup in each file.
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=100
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: Failed: Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=238
+I'll write the helper as a temporary script file instead.
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=236
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+No more leaks. Removing the leftover test folders from earlier runs (only these four test prefixes):
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=94
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Tests and contract pass. Now the docs. First, the exact game-ui line numbers for the note:
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=123
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=23
+[tool] status: Completed
+Now the NOTES file:
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=668
+[tool] status: Completed
+Now the README, section by section.
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=600
+[tool] status: Completed
+Build section:
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=391
+[tool] status: Completed
+Shortcuts, Where things live, checklist, decisions:
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=620
+[tool] status: Completed
+Now the Release test results section:
+[tool] Read File
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=47
+[tool] status: Completed
+The bridge heading landed in the middle of the decisions list. Moving it to its own section:
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=136
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=21
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=480
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=173
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+The inline script failed before writing (and the temp section file was already removed). Redoing it with a script file:
+[tool] Write File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=704
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+README done. Now the spec. Reading the relevant parts:
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=61
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=42
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Editing requirements.md:
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=400
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Add Requirement 11 at the end:
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=352
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Editing design.md:
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=891
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=114
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=28
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=469
+[tool] status: Completed
+Finally the desktop steering line about the game window:
+[tool] Read File
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=23
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=197
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+可以在游戏内打开 API 密钥设置了，`npm.cmd run dist` 现在只产出便携版 exe。重新打包的便携版通过了全部发布测试，测试中只用了假的 DeepSeek 密钥和 Mock 对局。
+
+## 发布测试（2026-11-28，便携版，每次冷启动用新的临时用户数据文件夹）
+
+| 检查项 | 结果 | 时间 |
+|---|---|---|
+| a. 首次冷启动 | 通过：首次设置窗口自动弹出（中文，3 个密钥输入框），点"离线游玩"后关闭 | "game server ready" 15.6 s，标题画面 16.0 s |
+| b. Mock 游玩 | 通过：语言 中文 → English → 中文，标题每次都跟着变，英文界面里没有中文字符；三家服务商都显示无密钥；观战局出现 6 句台词，新游戏开场 4 句；日志里没有 ERROR | |
+| d. 间隔 10 秒启动两次 | 通过：1 个窗口、1 个游戏服务器进程、1 行 ready，第二个启动器自己退出，没有报错 | ready 16.1 s；第二个启动器 20.3 s 后结束 |
+| e. 干净退出（a/b/f/g 之后和 d 之后各一次） | 通过：退出码 0，日志有 "game server stopped; quitting"，没有残留进程，没有残留 `nsXXXX.tmp\app` | 4.5–4.6 s |
+| f. 页脚 | 通过：中文显示"版本 0.1 · 桌面版"，英文显示"Version 0.1 · Desktop" | |
+| g. 游戏内打开设置 | 通过：AI 行有悬停提示"点击输入或更改 API 密钥"，点击打开设置；"设置 → 游戏 → API 密钥…"也能打开。在那里保存假的 DeepSeek 密钥后，标题自动显示"AI：deepseek-flash"，测试脚本没有刷新页面；没有开始任何对局；假密钥不在 `settings.json` 和 `desktop.log` 里 | 保存后 0.5 s 显示 |
+| h. 浏览器单独运行 game-ui | 通过：仍显示"版本 0.1 · 网页演示版"/"Ver. 0.1 · Web demo"，AI 行不可点击，没有 `hollowDesktop`，"设置 → 游戏"里没有密钥按钮 | |
+
+`desktop/README.md` 的发布测试表已经更新。测试脚本和临时文件夹都已删除，没有残留进程。
+
+## 修改内容
+
+**1. 只出便携版**
+- `electron-builder.yml` 只保留 portable 目标，删除了 nsis 和 zip。
+- 新增 `scripts/tidy-dist.mjs`，作为 dist 的最后一步，`dist/` 只留下便携版 exe 和 `win-unpacked/`。旧的 zip、安装包、blockmap 和 `builder-debug.yml` 已删掉。
+- `verify-package.mjs`、`packaging.test.mjs`、README、spec 的 requirements/design/tasks（新增任务 17、18 和需求 11）以及 `desktop.md` steering 都已更新。
+
+**2. 游戏内入口**
+- 主窗口的 preload 在 `hollow://game` 上暴露 `window.hollowDesktop = { isDesktop, version, openSettings() }`。不传任何密钥或状态。
+- 主进程只接受主窗口顶层框架、来自 `hollow://game/` 的这一个调用（`isGameSender`）。原有安全设置都没动。
+- game-ui 只改了 `title.js`、`menus.js`、`en.js`、`zh.js`，没有改 CSS。浏览器里没有这个 bridge，表现和以前完全一样。
+  - AI 选择仍然经过 `effectiveProvider`，"API 密钥…"按钮加在 AI 那一行下面。
+  - `desktop/NOTES-for-game-ui.md` 第 11 条逐行列出了改动和原因。
+- 保存后标题自动更新，不用额外代码：原有流程会重启服务器并重新加载 `hollow://game/`，页面会重新读取 `/api/status`。
+- 首次运行窗口的逻辑没变。
+
+**3. 新增测试**
+- `isGameSender` 和 `desktopBridgeArgs`（只允许纯版本号字符串）有单元测试。
+- e2e 新增一项：检查 bridge 的结构、页脚，以及两个入口都能打开设置。e2e 现在共 6 项，全部通过。
+
+**4. 顺手修的问题**
+- logger、settings-store、stage-game 三个单元测试每次运行会在 `%TEMP%` 留下约 40 个文件夹，现在会自动清理。
+- 之前累积的 936 个 `hl-*` 测试文件夹已删除，只删了这四个测试前缀。
+
+最终状态：`npm.cmd test` 159/159 通过，`npm.cmd run test:contract` 9/9 通过。
+
+## dist 文件
+- `C:\Users\Diannian\Desktop\Kiroween\desktop\dist\HollowLantern-0.1.0-portable.exe`：115,031,885 字节（109.7 MB）
+- `C:\Users\Diannian\Desktop\Kiroween\desktop\dist\win-unpacked\`：构建过程中生成，校验时要用
+
+最后一次打包后只改了测试和文档，没有改应用代码或打包配置，所以没有重新打包。
+
+## 未能验证
+- 这台电脑没有装 Playwright 自带的 Chromium，h 项改用 Playwright 驱动本机的 Chrome（`channel: 'chrome'`）完成。
+- 悬停提示只检查了文字内容，没有人眼确认实际显示效果。
+- 这次没有测启动画面（splash）出现的时间，也没有重测 c 项（热启动），README 里的 c 项是 11-27 的结果。
+- 没有用真实密钥测试，也没有跑真实 AI 对局。[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=390
+

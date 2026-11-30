@@ -1,0 +1,26 @@
+# Secrets: API keys live in .env files and never go into the repository
+.env
+.env.*
+!.env.example
+
+# Dependencies (the Windows voice runtime for game-ui ships in the Release zip instead)
+node_modules/
+
+# Build output (the portable exe ships on the Releases page)
+desktop/dist/
+desktop/build/game/
+desktop/test-results/
+desktop/playwright-report/
+
+# Game logs, written by every local game
+logs/
+
+# The voice model (about 100 MB) ships in the Release zip
+game-ui/server/voice/model/*.onnx
+
+# Local work folders that are not part of the project
+/tmp/
+/tools/
+/lab-next/
+/art/
+/screenshots/

@@ -1,0 +1,50 @@
+# The Windows portable exe for Hollow Lantern (design.md "Packaging"). Run `npm run dist`, which stages the game first.
+appId: dev.kiroween.hollowlantern
+productName: Hollow Lantern
+directories:
+  output: dist
+  buildResources: build
+# The shell only. build/icon.png is also used at run time (window and About icon).
+files:
+  - "src/**/*"
+  - "package.json"
+  - "build/icon.png"
+# The game (staged by scripts/stage-game.mjs) sits outside the asar as plain files, so the game server imports it
+# as ordinary ES modules and the engine reads prompts/ from disk.
+extraResources:
+  - from: build/game
+    to: game
+    filter: ["**/*"]
+asar: true
+# Only the Electron locales of the game's two languages (55 locale files, 49 MB, cost about 10 s on every start of
+# the portable exe; README "Release test"). Compression stays the default ("normal"); with portable.useZip below it
+# means NSIS's own zlib.
+electronLanguages: [en-US, zh-CN]
+# The game server runs in Electron's utility process (spike, task 3.1), so Electron never has to run as plain Node.
+electronFuses:
+  runAsNode: false
+  enableCookieEncryption: true
+  enableNodeOptionsEnvironmentVariable: false
+  enableNodeCliInspectArguments: false
+  onlyLoadAppFromAsar: true
+  grantFileProtocolExtraPrivileges: false
+win:
+  icon: build/icon.png
+  # One download only: the portable exe (no installer, no zip; decided with the project owner, 2026-11-28).
+  target:
+    - target: portable
+      arch: [x64]
+portable:
+  artifactName: HollowLantern-${version}-portable.exe
+  # useZip: NSIS unpacks the app files itself, straight into the unpack folder (zlib, one write per file). Without it the
+  # launcher writes a 7z archive to %TEMP%, unpacks it (LZMA) into a second folder and copies that folder again:
+  # 30 s to "game server ready" for the 212 MB exe with the voices, against 9 s for a 263 MB exe with useZip
+  # (README "Release test", 2026-11-29).
+  useZip: true
+  # Shown at once while the exe unpacks (about 9 s). BgImage takes only .bmp (npm run splash).
+  splashImage: build/splash.bmp
+  # true = unpack into this launch's own NSIS plugins folder (%TEMP%\nsXXXX.tmp\app), which is deleted on exit.
+  # The default (a fixed per-build name in %TEMP%) lets a second launch wipe and rewrite the folder the first copy
+  # is running from (README "Portable unpack folder"). Note: in electron-builder 26 `false` also selects the fixed
+  # per-build name; only `true` gives a per-launch folder (NsisTarget.js: string or falsy -> UNPACK_DIR_NAME).
+  unpackDirName: true

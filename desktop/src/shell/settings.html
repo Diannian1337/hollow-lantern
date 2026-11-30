@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Settings</title>
+  <link rel="stylesheet" href="shell.css">
+</head>
+<body class="settings-page">
+  <form id="form" class="settings" autocomplete="off" novalidate hidden>
+    <h1 id="title"></h1>
+    <p id="gameWarning" class="warn" data-t="settings.gameWarning" role="note" hidden></p>
+
+    <section>
+      <h2 data-t="settings.ai"></h2>
+      <p class="note" data-t="settings.aiNote"></p>
+      <p id="noEncryption" class="note warn" data-t="settings.noEncryption" hidden></p>
+    </section>
+
+    <!-- One section per AI (Anthropic, DeepSeek, OpenAI), each with its fixed model, built by settings.js -->
+    <div id="providers"></div>
+
+    <section>
+      <p id="desktopLog" class="note"></p>
+    </section>
+
+    <p id="saveError" class="warn" role="alert" hidden></p>
+    <p id="status" class="note" role="status"></p>
+
+    <footer>
+      <button type="button" id="offline" data-t="settings.playOffline" hidden></button>
+      <span class="spacer"></span>
+      <button type="button" id="cancel" data-t="settings.cancel"></button>
+      <button type="submit" id="save" class="primary" data-t="settings.save"></button>
+    </footer>
+  </form>
+  <script type="module" src="settings.js"></script>
+</body>
+</html>

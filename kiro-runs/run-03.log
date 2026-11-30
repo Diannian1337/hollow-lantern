@@ -1,0 +1,312 @@
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=9
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=63
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run Command
+[tool] Run Command
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] Read File
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=53
+[tool] status: Completed
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=78
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=49
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=202
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=119
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=156
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the BMP encoder (pure), the splash script, and config.
+[tool] Write File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=295
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=691
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=84
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Let me view it (convert to PNG temporarily for viewing).
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=55
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=17
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=86
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the builder config.
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=190
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Backtick escapes mangled the comment; fixing.
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=91
+[tool] status: Failed: Replace in File
+[tool] Read File
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=20
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=101
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[tool] status: Failed: Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=240
+Using str_replace instead.
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=247
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=519
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=30
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Tests pass, no app running. Building.
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=31
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run Command
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=115
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=102
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=97
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=363
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=84
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=59
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=116
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=56
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=80
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=16
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=98
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Write File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=336
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=51
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=69
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Fixing the script's single-window bug.
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=88
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=152
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=199
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=42
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Tool Load
+[tool] status: Completed
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=111
+[tool] web_search
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=26
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=268
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=158
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=94
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Failed: Run Command
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=82
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=70
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+Now the README.
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=559
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=541
+[tool] status: Completed
+Also the intro line and "What was checked".
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=181
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=51
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+[tool] Read File
+[tool] status: InProgress
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=39
+[tool] status: Completed
+[tool] Replace in File
+[tool] status: Pending
+[tool] status: Completed
+[tool] Run Command
+[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=217
+[tool] status: InProgress
+[tool] status: InProgress
+[tool] status: Completed
+便携版的两个问题都修好了：解压时会立刻显示启动画面，解压期间再双击一次也不会再破坏正在启动的那份。另外加了 zip 包，NSIS 安装包和便携 exe 都保留。`npm.cmd run dist`、`npm.cmd test`（132 项）、`npm.cmd run test:contract`（7 项）和 verify 步骤全部通过。
+
+## 改了什么
+- **启动画面**：设置了 `portable.splashImage: build/splash.bmp`。图片是 640×360 的 24 位 BMP，用游戏的 bridge 背景和 Cinzel/Cormorant 字体画成，写着 "Unpacking the ship… This takes about a minute."。生成脚本是 `npm run splash`（`scripts/make-splash.mjs`，加上自写的 `scripts/bmp.mjs`），没有新增依赖。画面上只有英文，因为这时还不知道游戏语言，按规则不能中英混排。
+- **解压目录**：设置了 `unpackDirName: true`。原因是查了 electron-builder 26.18.0 的源码（`NsisTarget.js`）：默认值和字符串都是固定目录；文档说 `false` 是"每次启动独立"，实际也会选固定的每版本目录。只有 `true` 会解压到本次启动自己的 `%TEMP%\nsXXXX.tmp\app`，所以没有哪次启动能动到另一次启动的文件。第二个副本解压完后，会被现有的单实例锁拦下：它把第一个窗口带到前台后自己退出，并删掉自己的目录。理由写在 README 新增的 "Portable unpack folder" 一节。
+- **zip 目标**：zip 的文件名由 `win.artifactName` 决定，因为 electron-builder 不接受顶层的 `zip:` 段。verify 会检查 zip 根目录里有 `Hollow Lantern.exe`、`app.asar` 和 `server.js`。
+- **测试**：新增 `test/packaging.test.mjs`，检查配置和 BMP 编码。
+- **README**：Install 一节说明便携版每次启动约一分钟，并推荐安装包或 zip；同时更新了 Build、日志位置、手动检查清单和实测记录。
+- **spec**：`design.md` 加了一段修订说明。
+
+## 产物
+| 文件 | 大小 |
+|---|---|
+| `C:\Users\Diannian\Desktop\Kiroween\desktop\dist\HollowLantern-Setup-0.1.0.exe` | 135,275,874 字节（129.0 MB） |
+| `C:\Users\Diannian\Desktop\Kiroween\desktop\dist\HollowLantern-0.1.0-portable.exe` | 123,002,713 字节（117.3 MB） |
+| `C:\Users\Diannian\Desktop\Kiroween\desktop\dist\HollowLantern-0.1.0-win-x64.zip` | 167,461,372 字节（159.7 MB） |
+
+## 本机实测
+- **便携版单次启动**：启动画面 0.5 s 出现；desktop.log 的 "game server ready" 在 36.2 s，游戏窗口在 36.6 s。
+- **便携版间隔 10 s 启动两次**：两份同时解压，所以第一份变慢，"game server ready" 和窗口都在约 64 s。第二个启动器在约 89 s 自行退出。最后只有一个窗口和一个服务器，desktop.log 里没有 ERR_MODULE_NOT_FOUND 或其他错误。
+- **退出**：每次退出都记录了 "game server stopped; quitting"，`%TEMP%` 里没有留下解压目录。
+- **zip 版**：用 PowerShell 解压花了 36 s；之后 "game server ready" 在 2.1 s，窗口在 2.4 s。
+- **清理**：我启动的所有副本都已正常关闭，没有残留进程。测试用的临时脚本和解压目录都已删除。
+
+## 没能验证的
+- **启动画面的位置**：我的截图是缩放裁切过的，它在 150% 缩放的屏幕上是否居中，从截图上不好确认。这已列入手动检查清单第 11 项。
+- **启动耗时**：受磁盘缓存和杀毒软件影响，本机这次是 36 s，你之前遇到的是约 70 s。
+- **安装包**：安装和卸载流程这次没有重新测试。
+- **其他电脑**：在其他电脑上和不同 DPI 下的表现没有测试。
+
+另外，`%TEMP%` 里有很多 `hl-clean-*`、`hl-log-*`、`hl-set-*`、`hl-stage-*` 目录，是单元测试本来就会留下的临时文件，不是这次改动造成的，我没有删。[INFO] [KRS] <-- GenerateAssistantResponseCommand done totalEvents=354
+
+EXIT=0 

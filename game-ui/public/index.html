@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hollow Lantern</title>
+  <link rel="stylesheet" href="css/fonts-zh.css">
+  <link rel="stylesheet" href="css/game.css">
+  <link rel="stylesheet" href="css/vn.css">
+  <link rel="stylesheet" href="css/menus.css">
+  <link rel="stylesheet" href="css/title.css">
+  <link rel="stylesheet" href="css/opening.css">
+  <link rel="stylesheet" href="css/rewind.css">
+  <link rel="stylesheet" href="css/review.css">
+</head>
+<body>
+  <!-- The game is drawn on a fixed 1600x900 stage that is scaled to fit the window (letterboxed). -->
+  <div id="viewport">
+    <div id="stage" data-scene="boot">
+      <div id="bg" class="layer"></div>        <!-- scene background (assets/bg/* or generated) -->
+      <div id="scene" class="layer"></div>     <!-- portraits, vote board, confrontation stage -->
+      <div id="hud" class="layer"></div>       <!-- corner controls, caption, shade, scene titles (hud.js) -->
+      <div id="dialogue" class="layer"></div>  <!-- nameplate + text (no box) -->
+      <div id="controls" class="layer"></div>  <!-- the player's actions on their turn -->
+      <div id="cutin" class="layer"></div>     <!-- day cards, CHALLENGE!, deaths, results -->
+      <div id="overlay" class="layer"></div>   <!-- log, case file, pickers, settings -->
+      <div id="toast" class="layer"></div>
+    </div>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

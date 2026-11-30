@@ -1,0 +1,17 @@
+{
+  "name": "hollow-lantern-game-ui",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hollow Lantern: the player-facing game window (trial-style visual novel UI) on top of the lab engine",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "dependencies": {
+    "onnxruntime-node": "1.21.0",
+    "phonemizer": "1.2.1"
+  }
+}

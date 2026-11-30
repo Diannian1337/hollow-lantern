@@ -1,0 +1,26 @@
+{
+  "name": "hollow-lantern-desktop",
+  "productName": "Hollow Lantern",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hollow Lantern desktop app: an Electron shell around the unmodified game-ui server and page",
+  "type": "module",
+  "main": "src/main.js",
+  "author": "Hollow Lantern",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test \"test/**/*.test.mjs\"",
+    "test:contract": "node --test contract/server.contract.mjs",
+    "test:e2e": "playwright test e2e",
+    "icon": "electron scripts/make-icon.mjs",
+    "splash": "electron scripts/make-splash.mjs",
+    "stage": "node scripts/stage-game.mjs",
+    "test:staged": "node scripts/test-staged.mjs",
+    "dist": "npm run stage && npm run test:staged && electron-builder --win && node scripts/verify-package.mjs && node scripts/tidy-dist.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "electron": "45.5.0",
+    "electron-builder": "26.18.0"
+  }
+}

@@ -1,0 +1,86 @@
+/* The post-game review (js/review.js), the lie marks in the Log once the truth is known (js/menus.js),
+   and the character cards of the opening (js/opening.js) and the case file. Stage pixels (1600x900).
+   Lies are blood red, true claims the Humans' green; the frame is the menus' (menus.css). */
+
+/* ───────────── Unmasked: one card per character ───────────── */
+.rv-cast { position: absolute; left: 50px; right: 268px; top: 112px; bottom: 22px; display: flex; flex-direction: column; }
+.rv-head { margin: 0 0 12px; font-family: var(--display); font-weight: 700; font-size: 21px; letter-spacing: .06em; color: var(--ember); text-shadow: 0 2px 4px #000; }
+.rv-note { margin: 10px 0 0; font-size: 18px; font-style: italic; color: rgba(233,220,196,.55); }
+.rv-grid { flex: 1; min-height: 0; display: grid; grid-template-rows: 1fr 1fr; gap: 12px; }
+.rv-card { position: relative; min-width: 0; display: flex; flex-direction: column; overflow: hidden; padding: 0 0 8px;
+  background: linear-gradient(180deg, rgba(26,18,20,.96), rgba(12,8,10,.96)); border: 1.5px solid rgba(233,220,196,.22); border-top: 4px solid var(--human);
+  box-shadow: 0 6px 20px rgba(0,0,0,.6); animation: flipIn .45s both; }
+.rv-card.wolf { border-top-color: var(--wolf); }
+.rv-card.me { box-shadow: 0 0 0 1.5px var(--ember), 0 0 22px rgba(255,160,80,.45); }
+.rv-card:has(.rv-liar) { cursor: pointer; }
+.rv-card:has(.rv-liar):hover { border-color: rgba(255,90,78,.7); filter: brightness(1.08); }
+.rv-pic { position: relative; flex: 0 0 168px; overflow: hidden; background: #0a0608; }
+.rv-pic .char-img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 6%; }
+.rv-card.gone .rv-pic .char-img { filter: grayscale(1) brightness(.55); }
+.rv-liar { position: absolute; right: 6px; bottom: 6px; padding: 2px 10px 3px; transform: rotate(-4deg); background: #8e1a14; color: #fff1e8;
+  font-family: var(--display); font-weight: 900; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; box-shadow: 0 2px 8px rgba(0,0,0,.7); }
+.rv-nm { margin: 6px 10px 0; font-family: var(--serif); font-weight: 700; font-size: 23px; line-height: 1.05; color: #f3ece2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rv-ttl { margin: 0 10px; min-height: 18px; font-size: 15px; font-style: italic; color: rgba(233,220,196,.6); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rv-role, .le-role { display: inline-block; font-family: var(--display); font-weight: 900; letter-spacing: .06em; text-transform: uppercase; line-height: 1; }
+.rv-card .rv-role { align-self: flex-start; margin: 5px 10px 0; padding: 4px 8px; font-size: 13px; }
+.rv-role.wolf, .le-role.wolf { background: #6a0e0e; color: #fff; }
+.rv-role.human, .le-role.human { background: #1d3a2c; color: var(--human); }
+.rv-fate { margin: 5px 10px 0; font-size: 15px; color: rgba(233,220,196,.75); }
+.rv-fate.cold { color: var(--frost); } .rv-fate.killed { color: #ff9c90; }
+.rv-claims { margin: 4px 10px 0; font-size: 15px; line-height: 1.25; }
+.rv-claims.none { color: rgba(233,220,196,.45); font-style: italic; }
+.rv-claim b { display: inline-block; width: 16px; font-weight: 900; }
+.rv-claim.lie { color: #ff8a7e; } .rv-claim.true { color: var(--human); }
+.rv-plan { margin: 4px 10px 0; font-size: 14px; font-style: italic; line-height: 1.2; color: #c9b8ff; }
+/* Twelve aboard: smaller cards */
+.rv-grid.big .rv-pic { flex-basis: 136px; }
+.rv-grid.big .rv-nm { font-size: 20px; }
+
+/* ───────────── Lies: one row per lie ───────────── */
+/* The review has tabs on the right edge: its scrolling pages stop short of them */
+.m-review .l-scroll { left: 150px; right: 280px; }
+.rv-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 6px; }
+.rv-chip { padding: 3px 14px 4px; border: 1px solid rgba(233,220,196,.35); background: rgba(16,11,12,.85); color: rgba(233,220,196,.85);
+  font-family: var(--serif); font-weight: 600; font-size: 19px; cursor: pointer; }
+.rv-chip:hover { border-color: var(--orange); color: var(--ember); }
+.rv-chip.on { background: #8e1a14; border-color: #ff8a7e; color: #fff1e8; }
+.rv-lie { position: relative; margin: 6px 0 12px; padding: 12px 16px 12px 20px; border-left: 4px solid #b3261c;
+  background: linear-gradient(90deg, rgba(120,20,16,.22), rgba(20,12,14,.5) 60%, transparent); }
+.rv-lie-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.rv-lie-head .rv-role { padding: 3px 8px; font-size: 12px; }
+.rv-lie-head .tag { font-size: 12px; padding: 0 8px; color: var(--ember); }
+.rv-stamp { margin-left: auto; padding: 1px 12px 2px; border: 2px solid #ff5a4e; color: #ff5a4e; transform: rotate(-3deg);
+  font-family: var(--display); font-weight: 900; font-size: 16px; letter-spacing: .14em; text-transform: uppercase; }
+.rv-said { margin-top: 6px; font-size: 24px; line-height: 1.3; font-style: italic; color: #efe6d8; text-shadow: 0 1px 2px #000; }
+.rv-claimline { margin-top: 4px; font-size: 19px; color: var(--ember); }
+.rv-verdict, .le-verdict { margin: 4px 0 0; padding: 0; list-style: none; font-size: 19px; line-height: 1.3; }
+.rv-verdict li::before, .le-verdict li::before { display: inline-block; width: 22px; font-weight: 900; }
+.rv-verdict li.fake, .rv-verdict li.false, .le-verdict li.fake, .le-verdict li.false { color: #ff8a7e; }
+.rv-verdict li.fake::before, .rv-verdict li.false::before, .le-verdict li.fake::before, .le-verdict li.false::before { content: '✗'; }
+.rv-verdict li.luck, .le-verdict li.luck { color: #e8c98a; }
+.rv-verdict li.luck::before, .le-verdict li.luck::before { content: '~'; }
+.rv-verdict li.true, .le-verdict li.true { color: var(--human); }
+.rv-verdict li.true::before, .le-verdict li.true::before { content: '✓'; }
+.rv-lie .le-inner { padding-left: 0; margin-top: 6px; }
+.rv-tl { margin: 26px 0 8px; padding: 6px 14px; font-family: var(--display); font-weight: 700; font-size: 18px; letter-spacing: .08em; color: #cbbcff;
+  border-top: 1px solid rgba(162,140,255,.45); background: linear-gradient(90deg, rgba(130,100,255,.16), transparent 70%); }
+
+/* ───────────── The Log, once the truth is known ───────────── */
+.le-head .le-role { padding: 3px 7px; font-size: 11px; }
+.le-mark { padding: 1px 9px 2px; font-family: var(--display); font-weight: 900; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; border: 1.5px solid currentColor; }
+.le-mark.lie { color: #ff5a4e; transform: rotate(-3deg); } .le-mark.true { color: var(--human); }
+.le.lie { background: linear-gradient(90deg, rgba(150,26,20,.2), transparent 70%); }
+.le-verdict { padding-left: 40px; font-size: 19px; }
+
+/* ───────────── Character card (opening walk-in) ───────────── */
+.cc-card { position: absolute; left: 74px; top: 176px; z-index: 2; width: 430px; padding: 18px 26px 20px 30px; pointer-events: none;
+  background: linear-gradient(160deg, rgba(20,13,16,.92), rgba(8,5,7,.88)); border: 1px solid rgba(233,220,196,.28); border-left: 4px solid var(--acc, #e9dcc4);
+  box-shadow: 0 10px 34px rgba(0,0,0,.7); animation: ccIn .45s cubic-bezier(.2,1.2,.4,1) both; }
+@keyframes ccIn { from { opacity: 0; transform: translateX(-30px); } }
+.cc-card .cc-nm { font-family: var(--serif); font-weight: 700; font-size: 44px; line-height: 1; color: #f3ece2; text-shadow: 0 2px 4px #000; }
+.cc-card .cc-nm b { color: var(--acc, #e9dcc4); font-size: 56px; }
+.cc-card .cc-ttl { margin-top: 4px; font-family: var(--display); font-weight: 700; font-size: 15px; letter-spacing: .2em; text-transform: uppercase; color: var(--orange-hot); }
+.cc-card .cc-p { margin-top: 12px; font-size: 24px; line-height: 1.3; font-style: italic; color: rgba(239,230,216,.92); }
+.cc-card .cc-q { margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(233,220,196,.22); font-size: 26px; font-weight: 700; line-height: 1.25; color: var(--ember); }
+.cc-card .cc-q small { display: block; margin-bottom: 2px; font-family: var(--display); font-size: 12px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: rgba(233,220,196,.55); }
+:root[data-lang="zh"] .cc-card .cc-p { font-style: normal; }
